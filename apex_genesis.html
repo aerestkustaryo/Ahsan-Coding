@@ -1,0 +1,1223 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width,initial-scale=1.0"/>
+<title>⚡ APEX-GENESIS · Pusat Komando Pertambangan</title>
+<script src="https://cdn.tailwindcss.com"></script>
+<script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.3/dist/chart.umd.min.js"></script>
+<style>
+/* ══════════════════════════════════════════════════
+   APEX-GENESIS · DARK INDUSTRIAL COMMAND CENTER CSS
+   ══════════════════════════════════════════════════ */
+@import url('https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@300;400;600;700&family=Orbitron:wght@500;700;900&display=swap');
+
+:root {
+  --bg-void:    #060910;
+  --bg-deep:    #0a0f1a;
+  --bg-card:    #0d1425;
+  --bg-raised:  #111b30;
+  --border:     #1e2d4a;
+  --border-glow:#2a4070;
+  --cyan:       #00e5ff;
+  --cyan-dim:   #00b8d9;
+  --amber:      #ffab00;
+  --amber-dim:  #e65c00;
+  --green:      #00e676;
+  --red:        #ff1744;
+  --violet:     #7c4dff;
+  --text:       #cdd6f4;
+  --muted:      #6b7a99;
+  --gold:       #ffd54f;
+}
+
+*,*::before,*::after { box-sizing:border-box; margin:0; padding:0; }
+html { scroll-behavior:smooth; }
+
+body {
+  font-family:'JetBrains Mono',monospace;
+  background:var(--bg-void);
+  color:var(--text);
+  min-height:100vh;
+  overflow-x:hidden;
+}
+
+/* ── GRID TEXTURE OVERLAY ── */
+body::before {
+  content:'';
+  position:fixed; inset:0; z-index:0; pointer-events:none;
+  background-image:
+    linear-gradient(rgba(0,229,255,0.02) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(0,229,255,0.02) 1px, transparent 1px);
+  background-size:48px 48px;
+}
+
+/* ── SCROLLBAR ── */
+::-webkit-scrollbar { width:5px; height:5px; }
+::-webkit-scrollbar-track { background:var(--bg-void); }
+::-webkit-scrollbar-thumb { background:var(--border-glow); border-radius:3px; }
+::-webkit-scrollbar-thumb:hover { background:var(--cyan-dim); }
+
+/* ── UTILITY ── */
+.z-content { position:relative; z-index:1; }
+
+/* ══ HEADER ══════════════════════════════════════ */
+.apex-header {
+  background:linear-gradient(90deg, #060910 0%, #0d1425 40%, #060c18 100%);
+  border-bottom:1px solid var(--border-glow);
+  box-shadow:0 0 40px rgba(0,229,255,0.06);
+  position:sticky; top:0; z-index:100;
+}
+.logo-orb {
+  width:42px; height:42px; border-radius:10px;
+  background:linear-gradient(135deg, #00e5ff22, #00e5ff55);
+  border:1.5px solid var(--cyan);
+  display:flex; align-items:center; justify-content:center;
+  box-shadow:0 0 16px rgba(0,229,255,0.4), inset 0 0 8px rgba(0,229,255,0.1);
+  animation:orbPulse 3s ease-in-out infinite;
+}
+@keyframes orbPulse {
+  0%,100%{ box-shadow:0 0 16px rgba(0,229,255,0.4), inset 0 0 8px rgba(0,229,255,0.1); }
+  50%    { box-shadow:0 0 30px rgba(0,229,255,0.7), inset 0 0 16px rgba(0,229,255,0.25); }
+}
+.apex-title {
+  font-family:'Orbitron',sans-serif;
+  font-weight:900; font-size:1.1rem;
+  letter-spacing:.18em;
+  background:linear-gradient(90deg,#fff 10%,var(--cyan) 55%,var(--amber) 100%);
+  -webkit-background-clip:text; -webkit-text-fill-color:transparent;
+  background-clip:text;
+}
+.status-badge {
+  display:flex; align-items:center; gap:6px;
+  background:rgba(0,230,118,0.08);
+  border:1px solid rgba(0,230,118,0.3);
+  border-radius:20px; padding:4px 12px;
+  font-size:.65rem; color:var(--green);
+  font-family:'Orbitron',sans-serif; letter-spacing:.12em;
+}
+.status-dot {
+  width:7px; height:7px; border-radius:50%;
+  background:var(--green);
+  box-shadow:0 0 6px var(--green);
+  animation:statusBlink 1.4s ease-in-out infinite;
+}
+@keyframes statusBlink {
+  0%,100%{ opacity:1; } 50%{ opacity:.3; }
+}
+.header-meta { font-size:.6rem; color:var(--muted); letter-spacing:.08em; }
+
+/* ══ FILTER BAR ══════════════════════════════════ */
+.filter-bar {
+  background:var(--bg-deep);
+  border-bottom:1px solid var(--border);
+  position:sticky; top:61px; z-index:90;
+  backdrop-filter:blur(12px);
+}
+.filter-select {
+  appearance:none;
+  background:var(--bg-card);
+  border:1px solid var(--border-glow);
+  border-radius:8px;
+  color:var(--text);
+  font-family:'JetBrains Mono',monospace;
+  font-size:.72rem;
+  padding:.4rem 2rem .4rem .75rem;
+  cursor:pointer;
+  transition:border-color .2s, box-shadow .2s;
+  background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='10' height='6'%3E%3Cpath d='M0 0l5 6 5-6z' fill='%2300e5ff'/%3E%3C/svg%3E");
+  background-repeat:no-repeat; background-position:right .65rem center;
+  min-width:180px;
+}
+.filter-select:hover,.filter-select:focus {
+  border-color:var(--cyan); box-shadow:0 0 0 2px rgba(0,229,255,.2); outline:none;
+}
+.filter-select option { background:var(--bg-deep); }
+.filter-label { font-size:.6rem; color:var(--muted); text-transform:uppercase; letter-spacing:.1em; display:block; margin-bottom:.25rem; }
+.btn-reset {
+  background:rgba(255,171,0,.08); border:1px solid rgba(255,171,0,.35);
+  border-radius:8px; color:var(--amber); font-family:'JetBrains Mono',monospace;
+  font-size:.7rem; font-weight:700; padding:.42rem 1rem; cursor:pointer;
+  transition:all .2s; letter-spacing:.06em; white-space:nowrap;
+}
+.btn-reset:hover { background:rgba(255,171,0,.18); border-color:var(--amber); box-shadow:0 0 12px rgba(255,171,0,.3); }
+
+/* ══ SECTION TITLE ═══════════════════════════════ */
+.section-title {
+  font-family:'Orbitron',sans-serif; font-size:.65rem; font-weight:700;
+  text-transform:uppercase; letter-spacing:.2em; color:var(--cyan);
+  margin-bottom:1rem; padding-left:.75rem;
+  border-left:3px solid var(--cyan);
+  text-shadow:0 0 10px rgba(0,229,255,.5);
+}
+
+/* ══ KPI CARDS ═══════════════════════════════════ */
+.kpi-card {
+  background:linear-gradient(135deg, var(--bg-card) 0%, var(--bg-deep) 100%);
+  border:1px solid var(--border-glow);
+  border-radius:14px;
+  padding:1.4rem 1.6rem;
+  position:relative; overflow:hidden;
+  transition:transform .25s, box-shadow .25s;
+  backdrop-filter:blur(8px);
+}
+.kpi-card::before {
+  content:''; position:absolute; inset:0; border-radius:14px;
+  background:radial-gradient(ellipse at top left, rgba(0,229,255,.04) 0%, transparent 65%);
+  pointer-events:none;
+}
+.kpi-card::after {
+  content:''; position:absolute; top:0; left:0; right:0; height:2px; border-radius:14px 14px 0 0;
+  background:linear-gradient(90deg, var(--cyan), var(--amber), transparent);
+}
+.kpi-card:hover { transform:translateY(-4px); box-shadow:0 12px 40px rgba(0,229,255,.12); }
+.kpi-icon { font-size:1.8rem; line-height:1; margin-bottom:.5rem; }
+.kpi-label {
+  font-size:.58rem; text-transform:uppercase; letter-spacing:.12em;
+  color:var(--muted); margin-bottom:.3rem;
+}
+.kpi-value {
+  font-family:'Orbitron',sans-serif; font-size:1.5rem; font-weight:700;
+  line-height:1.1; margin-bottom:.25rem;
+  transition:opacity .3s;
+}
+.kpi-sub { font-size:.6rem; color:var(--muted); }
+.kpi-trend { font-size:.62rem; font-weight:600; }
+.kpi-trend.up   { color:var(--green); }
+.kpi-trend.warn { color:var(--amber); }
+.kpi-trend.crit { color:var(--red); }
+/* Flash animation */
+@keyframes kpiFlash {
+  0%   { opacity:.3; transform:scale(.94); }
+  60%  { opacity:1;  transform:scale(1.03); }
+  100% { opacity:1;  transform:scale(1); }
+}
+.kpi-value.flash { animation:kpiFlash .45s ease forwards; }
+
+/* ══ CHART CARDS ══════════════════════════════════ */
+.chart-card {
+  background:var(--bg-card);
+  border:1px solid var(--border);
+  border-radius:14px;
+  padding:1.25rem;
+  position:relative; overflow:hidden;
+  transition:border-color .2s, box-shadow .2s;
+}
+.chart-card::before {
+  content:''; position:absolute; top:0; left:0; right:0; height:2px; border-radius:14px 14px 0 0;
+  background:linear-gradient(90deg, var(--cyan) 0%, var(--amber) 60%, transparent 100%);
+}
+.chart-card:hover { border-color:var(--border-glow); box-shadow:0 0 30px rgba(0,229,255,.07); }
+.chart-title {
+  font-family:'Orbitron',sans-serif; font-size:.62rem; font-weight:700;
+  text-transform:uppercase; letter-spacing:.12em; color:var(--cyan);
+  margin-bottom:.85rem; display:flex; align-items:center; gap:.5rem;
+}
+.chart-sub { font-size:.58rem; color:var(--muted); letter-spacing:.04em; margin-bottom:.85rem; margin-top:-.4rem; }
+.chart-wrap { position:relative; width:100%; }
+
+/* ══ TABLE ════════════════════════════════════════ */
+.table-card {
+  background:var(--bg-card);
+  border:1px solid var(--border);
+  border-radius:14px; overflow:hidden;
+}
+.table-card::before {
+  /* decorative top line */
+  content:''; display:block; height:2px;
+  background:linear-gradient(90deg, var(--cyan), var(--amber), var(--violet), transparent);
+}
+.tbl-search {
+  background:var(--bg-deep); border:1px solid var(--border-glow);
+  border-radius:8px; color:var(--text); font-family:'JetBrains Mono',monospace;
+  font-size:.75rem; padding:.45rem .75rem; width:100%;
+  transition:border-color .2s, box-shadow .2s;
+}
+.tbl-search:focus { outline:none; border-color:var(--cyan); box-shadow:0 0 0 2px rgba(0,229,255,.2); }
+.data-table { width:100%; border-collapse:collapse; }
+.data-table thead th {
+  background:var(--bg-raised); color:var(--muted);
+  font-size:.6rem; font-weight:700; text-transform:uppercase; letter-spacing:.1em;
+  padding:.7rem .9rem; text-align:left; white-space:nowrap;
+  border-bottom:1px solid var(--border); cursor:pointer; user-select:none;
+  transition:color .2s;
+}
+.data-table thead th:hover { color:var(--cyan); }
+.data-table thead th .sort-icon { display:inline-block; margin-left:.25rem; opacity:.4; transition:opacity .2s; }
+.data-table thead th:hover .sort-icon { opacity:1; }
+.data-table thead th.sorted-asc  .sort-icon { opacity:1; color:var(--cyan); }
+.data-table thead th.sorted-desc .sort-icon { opacity:1; color:var(--amber); }
+.data-table tbody tr {
+  border-bottom:1px solid var(--border);
+  transition:background .15s;
+}
+.data-table tbody tr:hover { background:rgba(0,229,255,.04); }
+.data-table tbody td {
+  padding:.65rem .9rem; font-size:.7rem; color:var(--text); white-space:nowrap;
+}
+.data-table tbody td:first-child { color:var(--cyan); font-weight:600; }
+
+/* Progress bar inside table */
+.prog-wrap { display:flex; align-items:center; gap:.5rem; min-width:120px; }
+.prog-bar-bg {
+  flex:1; height:6px; background:var(--bg-raised); border-radius:3px; overflow:hidden;
+}
+.prog-bar-fill {
+  height:100%; border-radius:3px;
+  background:linear-gradient(90deg,#00e5ff,#00e676);
+  transition:width .4s ease;
+}
+.prog-label { font-size:.65rem; color:var(--muted); width:28px; text-align:right; }
+
+/* Risk badge */
+.risk-badge {
+  display:inline-block; padding:2px 8px; border-radius:10px;
+  font-size:.6rem; font-weight:700; text-transform:uppercase; letter-spacing:.06em; white-space:nowrap;
+}
+.risk-low      { background:rgba(0,230,118,.12); color:#00e676; border:1px solid rgba(0,230,118,.3); }
+.risk-medium   { background:rgba(255,171,0,.12);  color:#ffab00; border:1px solid rgba(255,171,0,.3); }
+.risk-high     { background:rgba(255,171,0,.18);  color:#ff6d00; border:1px solid rgba(255,109,0,.4); }
+.risk-critical {
+  background:rgba(255,23,68,.15); color:#ff1744; border:1px solid rgba(255,23,68,.4);
+  animation:critPulse 1.6s ease-in-out infinite;
+}
+@keyframes critPulse {
+  0%,100%{ box-shadow:0 0 0 0 rgba(255,23,68,0); }
+  50%    { box-shadow:0 0 0 3px rgba(255,23,68,.3); }
+}
+
+/* Status badge */
+.status-tag {
+  display:inline-block; padding:2px 8px; border-radius:10px;
+  font-size:.6rem; font-weight:600; letter-spacing:.04em;
+}
+.st-completed  { background:rgba(0,230,118,.1);  color:#00e676; }
+.st-inprogress { background:rgba(0,229,255,.1);  color:#00e5ff; }
+.st-delayed    { background:rgba(255,109,0,.1);  color:#ff6d00; }
+.st-notstarted { background:rgba(107,122,153,.12); color:#8899bb; }
+
+/* Pagination */
+.pag-btn {
+  background:var(--bg-raised); border:1px solid var(--border);
+  border-radius:6px; color:var(--muted); font-family:'JetBrains Mono',monospace;
+  font-size:.65rem; padding:.3rem .7rem; cursor:pointer; transition:all .2s;
+}
+.pag-btn:hover:not(:disabled) { border-color:var(--cyan); color:var(--cyan); }
+.pag-btn:disabled { opacity:.3; cursor:not-allowed; }
+.pag-btn.active { background:rgba(0,229,255,.12); border-color:var(--cyan); color:var(--cyan); }
+
+/* Animated scanline header accent */
+.scan-line {
+  position:absolute; bottom:0; left:0; right:0; height:1px;
+  background:linear-gradient(90deg, transparent, var(--cyan), transparent);
+  opacity:.4;
+  animation:scan 4s ease-in-out infinite;
+}
+@keyframes scan {
+  0%{ transform:translateX(-100%); }
+  100%{ transform:translateX(100%); }
+}
+
+/* Responsive overrides */
+@media(max-width:640px){
+  .kpi-value { font-size:1.15rem; }
+  .apex-title { font-size:.85rem; }
+  .filter-select { min-width:140px; }
+}
+
+/* Tooltip override for Chart.js */
+.chartjs-tooltip {
+  background:var(--bg-raised) !important;
+  border:1px solid var(--border-glow) !important;
+  border-radius:8px !important;
+  color:var(--text) !important;
+  font-family:'JetBrains Mono',monospace !important;
+}
+</style>
+</head>
+
+<body class="z-content">
+
+<!-- ══════════════════════════════════════════════════
+     COMMAND CENTER HEADER
+══════════════════════════════════════════════════ -->
+<header class="apex-header z-content">
+  <div style="position:relative;overflow:hidden;">
+    <div class="max-w-screen-2xl mx-auto px-4 py-3 flex flex-col sm:flex-row items-center justify-between gap-3">
+      <!-- Logo + Title -->
+      <div class="flex items-center gap-3">
+        <div class="logo-orb"><span style="font-size:1.3rem;">⚡</span></div>
+        <div>
+          <div class="apex-title">APEX-GENESIS</div>
+          <div class="header-meta">PUSAT KOMANDO SIKLUS TAMBANG · 500 SIMPUL TUGAS · SISTEM SIAP</div>
+        </div>
+      </div>
+      <!-- Status cluster -->
+      <div class="flex items-center gap-3 flex-wrap justify-center">
+        <div class="status-badge">
+          <span class="status-dot"></span>STATUS SISTEM: AMAN / SINKRON LANGSUNG
+        </div>
+        <div style="font-size:.62rem; color:var(--muted); font-family:'Orbitron',sans-serif; letter-spacing:.08em;">
+          SIMPUL DATA: <span id="hdrRecords" style="color:var(--cyan);">500</span>
+          &nbsp;|&nbsp; DIFILTER: <span id="hdrFiltered" style="color:var(--amber);">500</span>
+        </div>
+      </div>
+    </div>
+    <div class="scan-line"></div>
+  </div>
+</header>
+
+<!-- ══════════════════════════════════════════════════
+     GLOBAL FILTER ENGINE
+══════════════════════════════════════════════════ -->
+<section class="filter-bar z-content">
+  <div class="max-w-screen-2xl mx-auto px-4 py-3">
+    <div class="flex flex-wrap items-end gap-4">
+
+      <div>
+        <label class="filter-label">🔵 Fase Proyek</label>
+        <select id="fPhase" class="filter-select">
+          <option value="">Semua Fase</option>
+        </select>
+      </div>
+
+      <div>
+        <label class="filter-label">🟡 Status Pelaksanaan</label>
+        <select id="fStatus" class="filter-select">
+          <option value="">Semua Status</option>
+        </select>
+      </div>
+
+      <div>
+        <label class="filter-label">🔴 Tingkat Risiko</label>
+        <select id="fRisk" class="filter-select">
+          <option value="">Semua Risiko</option>
+        </select>
+      </div>
+
+      <div>
+        <label class="filter-label">🟣 Departemen</label>
+        <select id="fDept" class="filter-select">
+          <option value="">Semua Departemen</option>
+        </select>
+      </div>
+
+      <button id="btnReset" class="btn-reset">↺ RESET SEMUA</button>
+    </div>
+  </div>
+</section>
+
+<!-- ══════════════════════════════════════════════════
+     MAIN DASHBOARD CONTENT
+══════════════════════════════════════════════════ -->
+<main class="max-w-screen-2xl mx-auto px-4 py-6 space-y-8 z-content" style="position:relative;z-index:1;">
+
+  <!-- ── KPI EXECUTIVE CARDS ── -->
+  <section>
+    <div class="section-title">📊 Matriks KPI Eksekutif — Metrik Waktu Nyata</div>
+    <div class="grid grid-cols-2 lg:grid-cols-4 gap-4">
+
+      <div class="kpi-card" style="--card-accent:var(--cyan);">
+        <div class="kpi-icon">💰</div>
+        <div class="kpi-label">Total Anggaran Siklus Hidup</div>
+        <div class="kpi-value" id="kpiBudget" style="color:var(--cyan);">—</div>
+        <div class="kpi-sub" id="kpiBudgetSub">Estimasi Rupiah</div>
+        <div class="kpi-trend" id="kpiBudgetTrend"></div>
+      </div>
+
+      <div class="kpi-card">
+        <div class="kpi-icon">🔥</div>
+        <div class="kpi-label">Total Realisasi Pengeluaran</div>
+        <div class="kpi-value" id="kpiSpent" style="color:var(--amber);">—</div>
+        <div class="kpi-sub" id="kpiSpentSub">Realisasi Belanja (Rp)</div>
+        <div class="kpi-trend" id="kpiSpentTrend"></div>
+      </div>
+
+      <div class="kpi-card">
+        <div class="kpi-icon">⚡</div>
+        <div class="kpi-label">Progres Master Keseluruhan</div>
+        <div class="kpi-value" id="kpiProgress" style="color:var(--green);">—</div>
+        <div class="kpi-sub" id="kpiProgressSub">Rata-rata Tertimbang %</div>
+        <div class="kpi-trend" id="kpiProgressTrend"></div>
+      </div>
+
+      <div class="kpi-card">
+        <div class="kpi-icon">👷</div>
+        <div class="kpi-label">Total Tenaga Kerja Aktif</div>
+        <div class="kpi-value" id="kpiWorkforce" style="color:var(--violet);">—</div>
+        <div class="kpi-sub" id="kpiWorkforceSub">Personel Ditugaskan</div>
+        <div class="kpi-trend" id="kpiWorkforceTrend"></div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ── ROW 1: Financial Burn Rate + Risk Matrix ── -->
+  <section class="grid grid-cols-1 xl:grid-cols-5 gap-6">
+
+    <!-- Financial Burn Rate — Grouped Bar (3/5 width) -->
+    <div class="chart-card xl:col-span-3">
+      <div class="chart-title">📊 Laju Pembakaran Anggaran &amp; Varians Fase</div>
+      <div class="chart-sub">Anggaran Estimasi vs Realisasi Belanja · 10 Fase Siklus Hidup</div>
+      <div class="chart-wrap" style="height:300px;">
+        <canvas id="chartBurnRate"></canvas>
+      </div>
+    </div>
+
+    <!-- Operational Risk Matrix — Doughnut (2/5 width) -->
+    <div class="chart-card xl:col-span-2">
+      <div class="chart-title">🔴 Matriks Risiko Operasional &amp; Kerentanan</div>
+      <div class="chart-sub">Distribusi risiko per tingkat · Integrasi dengan departemen</div>
+      <div class="chart-wrap" style="height:300px;">
+        <canvas id="chartRisk"></canvas>
+      </div>
+    </div>
+
+  </section>
+
+  <!-- ── ROW 2: Lifecycle Phase Velocity + Carbon Tracker ── -->
+  <section class="grid grid-cols-1 xl:grid-cols-2 gap-6">
+
+    <!-- Lifecycle Phase Velocity — Polar Area -->
+    <div class="chart-card">
+      <div class="chart-title">🌐 Kecepatan Fase Siklus Hidup</div>
+      <div class="chart-sub">Distribusi beban kerja &amp; bobot kemajuan per blok lokasi</div>
+      <div class="chart-wrap" style="height:320px;">
+        <canvas id="chartVelocity"></canvas>
+      </div>
+    </div>
+
+    <!-- Carbon Footprint Tracker — Area Line -->
+    <div class="chart-card">
+      <div class="chart-title">🌿 Pelacak Jejak Karbon &amp; Dampak Lingkungan</div>
+      <div class="chart-sub">Akumulasi target emisi (ton CO₂) berdasarkan lini departemen</div>
+      <div class="chart-wrap" style="height:320px;">
+        <canvas id="chartCarbon"></canvas>
+      </div>
+    </div>
+
+  </section>
+
+  <!-- ── ROW 3: NEXUS TASK MANAGEMENT TABLE ── -->
+  <section>
+    <div class="section-title">🗂️ Manajemen Tugas NEXUS &amp; Kecerdasan Audit — Kisi Data Interaktif</div>
+    <div class="table-card">
+
+      <!-- Table toolbar -->
+      <div class="flex flex-wrap items-center gap-3 px-4 py-3" style="border-bottom:1px solid var(--border);">
+        <input id="tblSearch" type="text" class="tbl-search" placeholder="🔍  Cari langsung di semua kolom…" style="max-width:340px;" />
+        <div style="font-size:.65rem; color:var(--muted); margin-left:auto;">
+          Menampilkan <span id="tblShowing" style="color:var(--cyan);">—</span> dari
+          <span id="tblTotal" style="color:var(--amber);">—</span> data
+        </div>
+      </div>
+
+      <!-- Table -->
+      <div style="overflow-x:auto;">
+        <table class="data-table" id="dataTable">
+          <thead>
+            <tr>
+              <th data-col="Task_ID">ID Tugas <span class="sort-icon">⇅</span></th>
+              <th data-col="Project_Phase">Fase <span class="sort-icon">⇅</span></th>
+              <th data-col="Location_Block">Lokasi <span class="sort-icon">⇅</span></th>
+              <th data-col="Execution_Status">Status <span class="sort-icon">⇅</span></th>
+              <th data-col="Risk_Level">Risiko <span class="sort-icon">⇅</span></th>
+              <th data-col="Progress_Percentage">Progres <span class="sort-icon">⇅</span></th>
+              <th data-col="Estimated_Budget_USD">Anggaran Est. <span class="sort-icon">⇅</span></th>
+              <th data-col="Actual_Spent_USD">Realisasi Belanja <span class="sort-icon">⇅</span></th>
+              <th data-col="Responsible_Department">Departemen <span class="sort-icon">⇅</span></th>
+              <th data-col="Workforce_Assigned">Tenaga Kerja <span class="sort-icon">⇅</span></th>
+            </tr>
+          </thead>
+          <tbody id="tableBody"></tbody>
+        </table>
+      </div>
+
+      <!-- Pagination -->
+      <div class="flex flex-wrap items-center justify-between gap-3 px-4 py-3" style="border-top:1px solid var(--border);">
+        <div style="font-size:.62rem; color:var(--muted);">
+          Halaman <span id="pagCurrent" style="color:var(--cyan);">1</span> dari <span id="pagTotal" style="color:var(--muted);">—</span>
+        </div>
+        <div class="flex gap-2 flex-wrap" id="paginationBtns"></div>
+      </div>
+
+    </div>
+  </section>
+
+</main>
+
+<!-- Footer -->
+<footer class="text-center py-5 border-t z-content" style="border-color:var(--border);background:var(--bg-deep);position:relative;z-index:1;">
+  <div style="font-family:'Orbitron',sans-serif; font-size:.58rem; color:var(--muted); letter-spacing:.15em;">
+    ⚡ APEX-GENESIS PUSAT KOMANDO PERTAMBANGAN &nbsp;·&nbsp; DATA: <code style="color:var(--amber);">mine_lifecycle_data.json</code> &nbsp;·&nbsp; DIBANGUN DENGAN CHART.JS &amp; TAILWIND CSS · 🇮🇩 INDONESIA
+  </div>
+</footer>
+
+<!-- ══════════════════════════════════════════════════
+     VANILLA JAVASCRIPT — MODULAR ARCHITECTURE
+══════════════════════════════════════════════════ -->
+<script>
+'use strict';
+/* ──────────────────────────────────────────────────
+   STATUS GLOBAL
+────────────────────────────────────────────────── */
+let RAW_DATA    = [];     // semua 500 data dari JSON
+let FILT_DATA   = [];     // subset yang sedang difilter
+let tableData   = [];     // baris tersaring untuk tabel
+let chartInst   = {};     // registri instance Chart.js
+let sortState   = { col: null, dir: 'asc' };
+let currentPage = 1;
+const PAGE_SIZE = 15;
+
+/* ──────────────────────────────────────────────────
+   KONVERSI KURS USD → IDR (Rupiah)
+   Kurs referensi: 1 USD ≈ Rp 16.000
+────────────────────────────────────────────────── */
+const KURS_USD_IDR = 16000;
+
+/* ──────────────────────────────────────────────────
+   PENGATURAN GLOBAL CHART.JS (tema gelap)
+────────────────────────────────────────────────── */
+Chart.defaults.color            = '#6b7a99';
+Chart.defaults.borderColor      = '#1e2d4a';
+Chart.defaults.font.family      = "'JetBrains Mono', monospace";
+Chart.defaults.font.size        = 10;
+Chart.defaults.plugins.legend.labels.boxWidth = 10;
+Chart.defaults.plugins.legend.labels.padding  = 10;
+
+/* ──────────────────────────────────────────────────
+   KONSTANTA — urutan fase untuk sumbu grafik
+────────────────────────────────────────────────── */
+const PHASE_ORDER = [
+  '1. Land Acquisition & Permit',
+  '2. Environmental Baseline & EIA',
+  '3. Infrastructure & Access Road',
+  '4. Land Clearing & Topsoil Removal',
+  '5. Overburden Stripping',
+  '6. Ore/Coal Extraction',
+  '7. Processing & Hauling',
+  '8. Tailings / Waste Management',
+  '9. Progressive Reclamation',
+  '10. Mine Closure & Decommissioning'
+];
+
+const PHASE_LABELS = [
+  'Akuisisi Lahan', 'AMDAL', 'Infrastruktur', 'Pembersihan',
+  'Pengupasan', 'Ekstraksi', 'Pengolahan', 'Tailing',
+  'Reklamasi', 'Penutupan'
+];
+
+/* ──────────────────────────────────────────────────
+   PALET WARNA
+────────────────────────────────────────────────── */
+const C = {
+  cyan:   '#00e5ff', amber:  '#ffab00', green:  '#00e676',
+  red:    '#ff1744', violet: '#7c4dff', sky:    '#40c4ff',
+  rose:   '#ff4081', teal:   '#1de9b6', gold:   '#ffd54f',
+  orange: '#ff6d00'
+};
+
+const PALETTE = [
+  C.cyan, C.amber, C.green, C.violet,
+  C.sky, C.rose, C.teal, C.gold, C.orange, C.red
+];
+
+/* ──────────────────────────────────────────────────
+   FUNGSI UTILITAS
+────────────────────────────────────────────────── */
+/**
+ * Konversi nilai USD → Rupiah lalu format ke notasi singkat Indonesia.
+ * Contoh: 1.500.000 USD → Rp 24,0 T (Triliun), Rp 240 M (Miliar), Rp 1,6 Jt (Juta)
+ */
+function fmtUSD(v) {
+  const rp = v * KURS_USD_IDR;
+  if (rp >= 1e12) return `Rp ${(rp/1e12).toFixed(2)} T`;
+  if (rp >= 1e9)  return `Rp ${(rp/1e9).toFixed(2)} M`;
+  if (rp >= 1e6)  return `Rp ${(rp/1e6).toFixed(1)} Jt`;
+  if (rp >= 1e3)  return `Rp ${(rp/1e3).toFixed(0)} Rb`;
+  return `Rp ${rp.toFixed(0)}`;
+}
+/** Format angka dengan pemisah ribuan Indonesia */
+function fmtNum(v) { return Math.round(v).toLocaleString('id-ID'); }
+/** Hapus instance chart jika sudah ada */
+function destroyChart(id) {
+  if (chartInst[id]) { chartInst[id].destroy(); delete chartInst[id]; }
+}
+/** Konfigurasi tooltip Chart.js bersama */
+function tooltipCfg(extras) {
+  return Object.assign({
+    backgroundColor:  '#0d1425',
+    borderColor:      '#2a4070',
+    borderWidth:      1,
+    titleColor:       '#00e5ff',
+    bodyColor:        '#cdd6f4',
+    padding:          10,
+    cornerRadius:     8,
+    titleFont:        { family:"'JetBrains Mono',monospace", size:11, weight:'700' },
+    bodyFont:         { family:"'JetBrains Mono',monospace", size:10 },
+  }, extras || {});
+}
+/** Agregasi: jumlahkan kolom numerik dikelompokkan per kunci */
+function aggSum(data, key, val) {
+  const m = {};
+  data.forEach(d => {
+    const k = d[key] || 'Unknown';
+    m[k] = (m[k] || 0) + parseFloat(d[val] || 0);
+  });
+  return m;
+}
+/** Agregasi: hitung kemunculan per kunci */
+function aggCount(data, key) {
+  const m = {};
+  data.forEach(d => { const k = d[key]||'Unknown'; m[k]=(m[k]||0)+1; });
+  return m;
+}
+/** Animasi kilat saat nilai KPI diperbarui */
+function flashKPI(id, val) {
+  const el = document.getElementById(id);
+  if (!el) return;
+  el.textContent = val;
+  el.classList.remove('flash');
+  void el.offsetWidth;
+  el.classList.add('flash');
+  setTimeout(()=>el.classList.remove('flash'), 600);
+}
+
+/* ──────────────────────────────────────────────────
+   1.  MUAT DATA
+────────────────────────────────────────────────── */
+async function loadData() {
+  try {
+    const res = await fetch('mine_lifecycle_data.json');
+    if (!res.ok) throw new Error(`HTTP ${res.status}`);
+    RAW_DATA = await res.json();
+    document.getElementById('hdrRecords').textContent = RAW_DATA.length;
+    populateFilters();
+    applyFilters();          // memicu render penuh
+  } catch(err) {
+    document.querySelector('main').innerHTML = `
+      <div style="display:flex;align-items:center;justify-content:center;min-height:60vh;color:#00e5ff;font-family:'Orbitron',sans-serif;text-align:center;flex-direction:column;gap:1rem;">
+        <div style="font-size:3rem">⚠️</div>
+        <p>Gagal memuat <code style="color:#ffab00">mine_lifecycle_data.json</code></p>
+        <p style="font-size:.75rem;color:#6b7a99;">${err.message}</p>
+      </div>`;
+  }
+}
+
+/* ──────────────────────────────────────────────────
+   2.  ISI DROPDOWN FILTER
+────────────────────────────────────────────────── */
+function populateFilters() {
+  const phases   = [...new Set(RAW_DATA.map(d=>d.Project_Phase))].sort();
+  const statuses = [...new Set(RAW_DATA.map(d=>d.Execution_Status))].sort();
+  const risks    = [...new Set(RAW_DATA.map(d=>d.Risk_Level))].sort();
+  const depts    = [...new Set(RAW_DATA.map(d=>d.Responsible_Department))].sort();
+
+  function fill(id, opts) {
+    const el = document.getElementById(id);
+    opts.forEach(o => {
+      const opt = document.createElement('option');
+      opt.value = opt.textContent = o;
+      el.appendChild(opt);
+    });
+    el.addEventListener('change', applyFilters);
+  }
+
+  fill('fPhase',  phases);
+  fill('fStatus', statuses);
+  fill('fRisk',   risks);
+  fill('fDept',   depts);
+
+  document.getElementById('btnReset').addEventListener('click', () => {
+    ['fPhase','fStatus','fRisk','fDept'].forEach(id => {
+      document.getElementById(id).value = '';
+    });
+    applyFilters();
+  });
+}
+
+/* ──────────────────────────────────────────────────
+   3.  TERAPKAN FILTER → memicu render ulang penuh
+────────────────────────────────────────────────── */
+function applyFilters() {
+  const phase  = document.getElementById('fPhase').value;
+  const status = document.getElementById('fStatus').value;
+  const risk   = document.getElementById('fRisk').value;
+  const dept   = document.getElementById('fDept').value;
+
+  FILT_DATA = RAW_DATA.filter(d => {
+    if (phase  && d.Project_Phase          !== phase)  return false;
+    if (status && d.Execution_Status       !== status) return false;
+    if (risk   && d.Risk_Level             !== risk)   return false;
+    if (dept   && d.Responsible_Department !== dept)   return false;
+    return true;
+  });
+
+  document.getElementById('hdrFiltered').textContent = FILT_DATA.length;
+  renderKPIs();
+  renderBurnRate();
+  renderRiskMatrix();
+  renderVelocity();
+  renderCarbon();
+  resetTable();
+}
+
+/* ──────────────────────────────────────────────────
+   4.  KARTU KPI
+────────────────────────────────────────────────── */
+function renderKPIs() {
+  const d = FILT_DATA;
+  const totalBudget  = d.reduce((s,r) => s + parseFloat(r.Estimated_Budget_USD||0), 0);
+  const totalSpent   = d.reduce((s,r) => s + parseFloat(r.Actual_Spent_USD||0), 0);
+  const avgProgress  = d.length ? d.reduce((s,r) => s + parseFloat(r.Progress_Percentage||0), 0) / d.length : 0;
+  const totalWork    = d.reduce((s,r) => s + parseInt(r.Workforce_Assigned||0), 0);
+  const burnRatio    = totalBudget > 0 ? ((totalSpent/totalBudget)*100).toFixed(1) : 0;
+  const critCount    = d.filter(r=>r.Risk_Level==='Critical').length;
+
+  flashKPI('kpiBudget',   fmtUSD(totalBudget));
+  flashKPI('kpiSpent',    fmtUSD(totalSpent));
+  flashKPI('kpiProgress', avgProgress.toFixed(1) + '%');
+  flashKPI('kpiWorkforce',fmtNum(totalWork));
+
+  document.getElementById('kpiBudgetSub').textContent   = `${d.length} tugas siklus hidup`;
+  document.getElementById('kpiSpentSub').textContent    = `Rasio pembakaran: ${burnRatio}% anggaran`;
+  document.getElementById('kpiProgressSub').textContent = `Rata-rata dari ${d.length} tugas`;
+  document.getElementById('kpiWorkforceSub').textContent= `Rata-rata ${d.length?Math.round(totalWork/d.length):0} per tugas`;
+
+  const bt = document.getElementById('kpiBudgetTrend');
+  bt.textContent = `⬆ ${fmtUSD(Math.abs(totalBudget - totalSpent))} selisih`;
+  bt.className   = 'kpi-trend ' + (totalSpent>totalBudget ? 'crit' : 'up');
+
+  const st = document.getElementById('kpiSpentTrend');
+  st.textContent = totalSpent > totalBudget ? '⚠ Melebihi Anggaran' : '✓ Dalam Anggaran';
+  st.className   = 'kpi-trend ' + (totalSpent>totalBudget ? 'crit' : 'up');
+
+  document.getElementById('kpiProgressTrend').textContent  = '';
+  document.getElementById('kpiWorkforceTrend').textContent  = `⚠ ${critCount} tugas kritis`;
+  document.getElementById('kpiWorkforceTrend').className    = 'kpi-trend ' + (critCount>0?'crit':'up');
+}
+
+/* ──────────────────────────────────────────────────
+   GRAFIK 1 — Laju Pembakaran Anggaran & Varians Fase
+   Bar Berkelompok: Anggaran Estimasi vs Realisasi
+   per 10 fase siklus hidup
+────────────────────────────────────────────────── */
+function renderBurnRate() {
+  destroyChart('chartBurnRate');
+
+  const budgetMap = aggSum(FILT_DATA, 'Project_Phase', 'Estimated_Budget_USD');
+  const spentMap  = aggSum(FILT_DATA, 'Project_Phase', 'Actual_Spent_USD');
+
+  const labels  = PHASE_ORDER.map((p,i) => PHASE_LABELS[i]);
+  const budgets = PHASE_ORDER.map(p => budgetMap[p] || 0);
+  const spents  = PHASE_ORDER.map(p => spentMap[p]  || 0);
+
+  const ctx = document.getElementById('chartBurnRate').getContext('2d');
+
+  chartInst['chartBurnRate'] = new Chart(ctx, {
+    type: 'bar',
+    data: {
+      labels,
+      datasets: [
+        {
+          label: 'Anggaran Estimasi',
+          data: budgets,
+          backgroundColor: 'rgba(0,229,255,0.25)',
+          borderColor:     C.cyan,
+          borderWidth: 1.5,
+          borderRadius: 5,
+        },
+        {
+          label: 'Realisasi Belanja',
+          data: spents,
+          backgroundColor: 'rgba(255,171,0,0.30)',
+          borderColor:     C.amber,
+          borderWidth: 1.5,
+          borderRadius: 5,
+        }
+      ]
+    },
+    options: {
+      responsive: true, maintainAspectRatio: false,
+      interaction: { mode: 'index', intersect: false },
+      plugins: {
+        legend: { labels: { color: '#cdd6f4', boxWidth: 10 } },
+        tooltip: tooltipCfg({
+          callbacks: {
+            // fmtUSD otomatis konversi USD → Rupiah
+            label: ctx => `${ctx.dataset.label}: ${fmtUSD(ctx.parsed.y)}`
+          }
+        })
+      },
+      scales: {
+        x: {
+          grid: { color: '#1e2d4a55' },
+          ticks: { color: '#6b7a99', font:{ size:9 }, maxRotation:35 }
+        },
+        y: {
+          grid: { color: '#1e2d4a55' },
+          ticks: { color: '#6b7a99', callback: v => fmtUSD(v), font:{ size:9 } }
+        }
+      }
+    }
+  });
+}
+
+/* ──────────────────────────────────────────────────
+   GRAFIK 2 — Matriks Risiko Operasional & Kerentanan
+   Donat: Tingkat Risiko × jumlah + departemen
+────────────────────────────────────────────────── */
+function renderRiskMatrix() {
+  destroyChart('chartRisk');
+
+  const riskMap = aggCount(FILT_DATA, 'Risk_Level');
+  /* Label risiko dalam Bahasa Indonesia */
+  const labelID  = { Low:'Rendah', Medium:'Sedang', High:'Tinggi', Critical:'Kritis' };
+  const order   = ['Low','Medium','High','Critical'];
+  const labelsEn = order.filter(k => riskMap[k] !== undefined);
+  const labels   = labelsEn.map(k => labelID[k]);   // tampilkan dalam Bahasa Indonesia
+  const values   = labelsEn.map(k => riskMap[k] || 0);
+
+  const riskColors = {
+    Low:      '#00e676', Medium: '#ffab00',
+    High:     '#ff6d00', Critical: '#ff1744'
+  };
+  const bgColors = labelsEn.map(l => riskColors[l]+'33');
+  const bdColors = labelsEn.map(l => riskColors[l]);
+
+  const ctx = document.getElementById('chartRisk').getContext('2d');
+  const total = values.reduce((a,b)=>a+b,0);
+
+  chartInst['chartRisk'] = new Chart(ctx, {
+    type: 'doughnut',
+    data: {
+      labels,
+      datasets: [{
+        data: values,
+        backgroundColor: bgColors,
+        borderColor:     bdColors,
+        borderWidth: 2,
+        hoverOffset: 10,
+      }]
+    },
+    options: {
+      responsive: true, maintainAspectRatio: false,
+      cutout: '62%',
+      plugins: {
+        legend: {
+          position: 'bottom',
+          labels: { color: '#cdd6f4', boxWidth: 10, font:{ size:9 }, padding:10 }
+        },
+        tooltip: tooltipCfg({
+          callbacks: {
+            label: ctx => {
+              const pct = total > 0 ? ((ctx.parsed/total)*100).toFixed(1) : 0;
+              return ` ${ctx.label}: ${ctx.parsed} tugas (${pct}%)`;
+            }
+          }
+        })
+      }
+    }
+  });
+}
+
+/* ──────────────────────────────────────────────────
+   GRAFIK 3 — Kecepatan Fase Siklus Hidup
+   Polar Area: beban kerja (jumlah tugas × rata progres)
+   per Blok Lokasi
+────────────────────────────────────────────────── */
+function renderVelocity() {
+  destroyChart('chartVelocity');
+
+  // Kecepatan = rata-rata Progress_Percentage per Blok Lokasi
+  const blocks = [...new Set(FILT_DATA.map(d=>d.Location_Block))].sort();
+  const velocities = blocks.map(b => {
+    const rows = FILT_DATA.filter(d=>d.Location_Block===b);
+    const totalProg = rows.reduce((s,d)=>s+parseFloat(d.Progress_Percentage||0), 0);
+    return parseFloat((totalProg / (rows.length||1)).toFixed(1));
+  });
+
+  const ctx = document.getElementById('chartVelocity').getContext('2d');
+
+  chartInst['chartVelocity'] = new Chart(ctx, {
+    type: 'polarArea',
+    data: {
+      labels: blocks,
+      datasets: [{
+        data: velocities,
+        backgroundColor: PALETTE.slice(0, blocks.length).map(c => c+'44'),
+        borderColor:     PALETTE.slice(0, blocks.length),
+        borderWidth: 2,
+      }]
+    },
+    options: {
+      responsive: true, maintainAspectRatio: false,
+      scales: {
+        r: {
+          grid:  { color: '#1e2d4a' },
+          ticks: { backdropColor:'transparent', color:'#6b7a99', font:{ size:9 } }
+        }
+      },
+      plugins: {
+        legend: {
+          position: 'bottom',
+          labels: { color:'#cdd6f4', boxWidth:10, font:{ size:9 }, padding:10 }
+        },
+        tooltip: tooltipCfg({
+          callbacks: {
+            label: ctx => ` ${ctx.label}: ${ctx.parsed.r.toFixed(1)}% rata-rata progres`
+          }
+        })
+      }
+    }
+  });
+}
+
+/* ──────────────────────────────────────────────────
+   GRAFIK 4 — Jejak Karbon & Dampak Lingkungan
+   Garis/Area: akumulasi Carbon_Emission_Target_Tons
+   per departemen
+────────────────────────────────────────────────── */
+function renderCarbon() {
+  destroyChart('chartCarbon');
+
+  const depts = [...new Set(FILT_DATA.map(d=>d.Responsible_Department))].sort();
+
+  // Kelompokkan per departemen, agregasi karbon per fase sesuai urutan
+  const datasets = depts.map((dept, i) => {
+    const deptRows = FILT_DATA.filter(d=>d.Responsible_Department===dept);
+    const phaseCarbon = PHASE_ORDER.map(phase => {
+      const rows = deptRows.filter(d=>d.Project_Phase===phase);
+      return rows.reduce((s,d)=>s+parseFloat(d.Carbon_Emission_Target_Tons||0), 0);
+    });
+    // Jumlah kumulatif
+    const cumulative = phaseCarbon.reduce((acc, v) => {
+      acc.push((acc.length ? acc[acc.length-1] : 0) + v);
+      return acc;
+    }, []);
+    const color = PALETTE[i % PALETTE.length];
+    return {
+      label: dept,
+      data: cumulative,
+      borderColor: color,
+      backgroundColor: color + '18',
+      borderWidth: 2,
+      fill: true,
+      tension: 0.4,
+      pointRadius: 3,
+      pointHoverRadius: 6,
+      pointBackgroundColor: color,
+    };
+  });
+
+  const ctx = document.getElementById('chartCarbon').getContext('2d');
+
+  chartInst['chartCarbon'] = new Chart(ctx, {
+    type: 'line',
+    data: { labels: PHASE_LABELS, datasets },
+    options: {
+      responsive: true, maintainAspectRatio: false,
+      interaction: { mode: 'index', intersect: false },
+      plugins: {
+        legend: {
+          position: 'bottom',
+          labels: { color:'#cdd6f4', boxWidth:10, font:{ size:9 }, padding:8 }
+        },
+        tooltip: tooltipCfg({
+          callbacks: {
+            label: ctx => `${ctx.dataset.label}: ${fmtNum(ctx.parsed.y)} ton CO₂ (kumulatif)`
+          }
+        })
+      },
+      scales: {
+        x: {
+          grid:  { color:'#1e2d4a55' },
+          ticks: { color:'#6b7a99', font:{ size:9 }, maxRotation:35 }
+        },
+        y: {
+          grid:  { color:'#1e2d4a55' },
+          ticks: { color:'#6b7a99', font:{ size:9 }, callback: v => fmtNum(v)+' ton' }
+        }
+      }
+    }
+  });
+}
+
+/* ──────────────────────────────────────────────────
+   5.  TABEL — pencarian + pengurutan + paginasi
+────────────────────────────────────────────────── */
+/* Badge risiko dalam Bahasa Indonesia */
+function riskBadge(level) {
+  const cls = { Low:'risk-low', Medium:'risk-medium', High:'risk-high', Critical:'risk-critical' };
+  const labelID = { Low:'Rendah', Medium:'Sedang', High:'Tinggi', Critical:'Kritis' };
+  return `<span class="risk-badge ${cls[level]||'risk-low'}">${labelID[level]||level}</span>`;
+}
+/* Badge status pelaksanaan dalam Bahasa Indonesia */
+function statusBadge(s) {
+  const m = {
+    'Completed':   'st-completed',
+    'In Progress': 'st-inprogress',
+    'Delayed':     'st-delayed',
+    'Not Started': 'st-notstarted'
+  };
+  const labelID = {
+    'Completed':   'Selesai',
+    'In Progress': 'Sedang Berjalan',
+    'Delayed':     'Tertunda',
+    'Not Started': 'Belum Dimulai'
+  };
+  return `<span class="status-tag ${m[s]||'st-notstarted'}">${labelID[s]||s}</span>`;
+}
+/* Progress bar HTML */
+function progressBar(pct) {
+  const p = parseFloat(pct)||0;
+  return `<div class="prog-wrap">
+    <div class="prog-bar-bg"><div class="prog-bar-fill" style="width:${p}%"></div></div>
+    <span class="prog-label">${p}%</span>
+  </div>`;
+}
+/* Persingkat nama fase untuk tampilan tabel */
+function shortPhase(p) {
+  return p.replace(/^\d+\.\s/, '').substring(0,22) + (p.length>25?'…':'');
+}
+
+function resetTable() {
+  currentPage = 1;
+  sortState   = { col: null, dir: 'asc' };
+  document.querySelectorAll('#dataTable thead th').forEach(th => {
+    th.classList.remove('sorted-asc','sorted-desc');
+  });
+  filterTable();
+}
+
+function filterTable() {
+  const q = document.getElementById('tblSearch').value.toLowerCase().trim();
+  tableData = q
+    ? FILT_DATA.filter(d =>
+        Object.values(d).some(v => String(v).toLowerCase().includes(q))
+      )
+    : [...FILT_DATA];
+
+  if (sortState.col) applySort();
+  currentPage = 1;
+  renderTable();
+}
+
+function applySort() {
+  const { col, dir } = sortState;
+  tableData.sort((a, b) => {
+    let va = a[col], vb = b[col];
+    const na = parseFloat(va), nb = parseFloat(vb);
+    if (!isNaN(na) && !isNaN(nb)) { va=na; vb=nb; }
+    if (va < vb) return dir==='asc' ? -1 : 1;
+    if (va > vb) return dir==='asc' ?  1 : -1;
+    return 0;
+  });
+}
+
+function renderTable() {
+  const total = tableData.length;
+  const pages = Math.max(1, Math.ceil(total / PAGE_SIZE));
+  if (currentPage > pages) currentPage = pages;
+
+  const start = (currentPage - 1) * PAGE_SIZE;
+  const slice = tableData.slice(start, start + PAGE_SIZE);
+
+  document.getElementById('tblShowing').textContent = `${start+1}–${Math.min(start+PAGE_SIZE,total)}`;
+  document.getElementById('tblTotal').textContent   = total;
+  document.getElementById('pagCurrent').textContent = currentPage;
+  document.getElementById('pagTotal').textContent   = pages;
+
+  const tbody = document.getElementById('tableBody');
+  if (slice.length === 0) {
+    tbody.innerHTML = `<tr><td colspan="10" style="text-align:center;color:var(--muted);padding:2rem;">Tidak ada data yang sesuai dengan filter saat ini.</td></tr>`;
+  } else {
+    tbody.innerHTML = slice.map(d => `
+      <tr>
+        <td>${d.Task_ID}</td>
+        <td style="max-width:160px;overflow:hidden;text-overflow:ellipsis;" title="${d.Project_Phase}">${shortPhase(d.Project_Phase)}</td>
+        <td>${d.Location_Block}</td>
+        <td>${statusBadge(d.Execution_Status)}</td>
+        <td>${riskBadge(d.Risk_Level)}</td>
+        <td>${progressBar(d.Progress_Percentage)}</td>
+        <td>${fmtUSD(parseFloat(d.Estimated_Budget_USD||0))}</td>
+        <td>${fmtUSD(parseFloat(d.Actual_Spent_USD||0))}</td>
+        <td style="font-size:.65rem;color:#8899bb;">${d.Responsible_Department}</td>
+        <td style="text-align:center;">${d.Workforce_Assigned}</td>
+      </tr>`).join('');
+  }
+
+  renderPagination(pages);
+}
+
+function renderPagination(pages) {
+  const cont = document.getElementById('paginationBtns');
+  cont.innerHTML = '';
+
+  const prev = document.createElement('button');
+  prev.className = 'pag-btn'; prev.textContent = '◂ Sebelum';
+  prev.disabled = currentPage === 1;
+  prev.onclick = () => { currentPage--; renderTable(); };
+  cont.appendChild(prev);
+
+  // Show max 7 page buttons
+  const range = [];
+  if (pages <= 7) { for(let i=1;i<=pages;i++) range.push(i); }
+  else {
+    range.push(1);
+    if (currentPage > 3) range.push('…');
+    const lo = Math.max(2, currentPage-1), hi = Math.min(pages-1, currentPage+1);
+    for(let i=lo;i<=hi;i++) range.push(i);
+    if (currentPage < pages-2) range.push('…');
+    range.push(pages);
+  }
+
+  range.forEach(p => {
+    if (p === '…') {
+      const el = document.createElement('span');
+      el.style.cssText='color:var(--muted);font-size:.7rem;padding:0 .25rem;';
+      el.textContent='…';
+      cont.appendChild(el);
+    } else {
+      const btn = document.createElement('button');
+      btn.className = 'pag-btn' + (p===currentPage ? ' active' : '');
+      btn.textContent = p;
+      btn.onclick = () => { currentPage=p; renderTable(); };
+      cont.appendChild(btn);
+    }
+  });
+
+  const next = document.createElement('button');
+  next.className = 'pag-btn'; next.textContent = 'Berikut ▸';
+  next.disabled = currentPage === pages;
+  next.onclick = () => { currentPage++; renderTable(); };
+  cont.appendChild(next);
+}
+
+/* ── Tabel: listener pencarian langsung ── */
+document.getElementById('tblSearch').addEventListener('input', filterTable);
+
+/* ── Tabel: listener pengurutan kolom ── */
+document.querySelectorAll('#dataTable thead th[data-col]').forEach(th => {
+  th.addEventListener('click', () => {
+    const col = th.dataset.col;
+    if (sortState.col === col) {
+      sortState.dir = sortState.dir==='asc' ? 'desc' : 'asc';
+    } else {
+      sortState.col = col; sortState.dir = 'asc';
+    }
+    document.querySelectorAll('#dataTable thead th').forEach(h => {
+      h.classList.remove('sorted-asc','sorted-desc');
+    });
+    th.classList.add(sortState.dir==='asc' ? 'sorted-asc' : 'sorted-desc');
+    applySort(); renderTable();
+  });
+});
+
+/* ──────────────────────────────────────────────────
+   BOOTSTRAP — mulai saat DOM siap
+────────────────────────────────────────────────── */
+document.addEventListener('DOMContentLoaded', loadData);
+</script>
+</body>
+</html>

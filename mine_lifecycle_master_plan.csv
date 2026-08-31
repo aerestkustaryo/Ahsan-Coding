@@ -1,0 +1,501 @@
+Task_ID,Project_Phase,Planned_Start_Date,Target_Completion_Date,Location_Block,Estimated_Budget_USD,Actual_Spent_USD,Progress_Percentage,Risk_Level,Execution_Status,Responsible_Department,Workforce_Assigned,Carbon_Emission_Target_Tons
+MP-PLAN-5000,6. Ore/Coal Extraction,2026-03-20,2031-04-04,Block Gamma (Processing Hub),572583.27,1019596.86,4,High,In Progress,Environmental Science,93,3245.84
+MP-PLAN-5001,6. Ore/Coal Extraction,2035-06-22,2031-09-19,Block Delta (Tailings Facility),1084530.6,94170.66,53,Medium,Completed,Finance & Legal,49,978.41
+MP-PLAN-5002,1. Land Acquisition & Permit,2029-08-24,2032-06-04,Block Gamma (Processing Hub),957665.69,865251.28,7,Low,Completed,Finance & Legal,27,1349.2
+MP-PLAN-5003,4. Land Clearing & Topsoil Removal,2026-03-20,2031-12-19,Infrastructure Corridor,84059.86,118507.34,76,Low,In Progress,Operations,41,908.57
+MP-PLAN-5004,7. Processing & Hauling,2034-12-15,2032-02-27,Infrastructure Corridor,1117862.21,1214241.04,51,Low,Delayed,Civil Engineering,40,3124.77
+MP-PLAN-5005,8. Tailings / Waste Management,2033-11-04,2028-01-14,Infrastructure Corridor,1139965.41,144056.32,8,High,Completed,HSE & Compliance,55,2429.04
+MP-PLAN-5006,5. Overburden Stripping,2029-01-26,2031-08-22,Infrastructure Corridor,904716.11,117554.25,57,Medium,Completed,Finance & Legal,74,1404.75
+MP-PLAN-5007,9. Progressive Reclamation,2026-10-09,2031-06-20,Block Delta (Tailings Facility),418819.94,1078769.93,70,Low,Completed,Operations,119,382.04
+MP-PLAN-5008,7. Processing & Hauling,2032-11-05,2028-04-07,Block Beta (Central Zone),752211.97,742496.07,10,Medium,In Progress,Geology & Exploration,51,871.74
+MP-PLAN-5009,4. Land Clearing & Topsoil Removal,2026-07-10,2031-08-22,Block Beta (Central Zone),1112163.05,1298332.82,22,Medium,Completed,Civil Engineering,110,357.03
+MP-PLAN-5010,6. Ore/Coal Extraction,2031-06-27,2032-07-02,Infrastructure Corridor,830868.01,718999.73,56,High,Completed,HSE & Compliance,114,2656.77
+MP-PLAN-5011,5. Overburden Stripping,2030-03-22,2026-08-28,Block Beta (Central Zone),205309.61,597390.42,83,Low,Not Started,Environmental Science,79,1678.02
+MP-PLAN-5012,4. Land Clearing & Topsoil Removal,2034-06-30,2032-04-23,Block Alpha (North Pit),537148.19,21770.02,18,Low,In Progress,Civil Engineering,23,4459.05
+MP-PLAN-5013,8. Tailings / Waste Management,2028-03-03,2031-05-23,Block Beta (Central Zone),147968.01,554898.37,69,Low,In Progress,HSE & Compliance,72,2102.11
+MP-PLAN-5014,10. Mine Closure & Decommissioning,2027-08-27,2033-09-30,Block Delta (Tailings Facility),472082.31,121530.44,99,Medium,In Progress,Finance & Legal,102,3512.8
+MP-PLAN-5015,5. Overburden Stripping,2029-11-16,2035-01-12,Block Beta (Central Zone),467260.09,43410.34,20,Low,In Progress,HSE & Compliance,41,4740.32
+MP-PLAN-5016,3. Infrastructure & Access Road,2026-05-01,2031-02-21,Block Gamma (Processing Hub),785228.9,557768.11,3,High,Delayed,Environmental Science,57,2652.46
+MP-PLAN-5017,6. Ore/Coal Extraction,2027-04-30,2031-03-14,Block Delta (Tailings Facility),232782.45,630318.85,64,Medium,Completed,Operations,58,3476.67
+MP-PLAN-5018,7. Processing & Hauling,2030-02-01,2032-08-20,Block Delta (Tailings Facility),890490.81,1225167.12,96,Low,Completed,Finance & Legal,80,4575.43
+MP-PLAN-5019,5. Overburden Stripping,2030-12-27,2027-12-03,Block Beta (Central Zone),954763.79,935677.97,69,Low,Completed,Civil Engineering,58,859.64
+MP-PLAN-5020,7. Processing & Hauling,2028-07-21,2034-07-21,Block Beta (Central Zone),772285.79,168799.79,68,Medium,Completed,Environmental Science,82,2166.82
+MP-PLAN-5021,6. Ore/Coal Extraction,2029-05-25,2031-04-25,Infrastructure Corridor,713246.48,576947.47,15,Medium,In Progress,Civil Engineering,94,1189.62
+MP-PLAN-5022,2. Environmental Baseline & EIA,2026-07-24,2029-03-02,Infrastructure Corridor,332372.05,761952.43,59,Low,In Progress,Operations,92,1020.94
+MP-PLAN-5023,3. Infrastructure & Access Road,2029-03-30,2031-08-22,Block Gamma (Processing Hub),451864.26,358906.91,90,Low,Not Started,HSE & Compliance,58,4490.17
+MP-PLAN-5024,4. Land Clearing & Topsoil Removal,2033-02-18,2028-10-13,Block Delta (Tailings Facility),1113479.1,133102.91,53,High,Not Started,HSE & Compliance,109,4441.65
+MP-PLAN-5025,10. Mine Closure & Decommissioning,2026-09-25,2033-11-25,Block Delta (Tailings Facility),410161.26,773314.85,11,Low,Completed,Environmental Science,110,4743.31
+MP-PLAN-5026,6. Ore/Coal Extraction,2033-10-14,2028-03-03,Block Beta (Central Zone),929674.88,737599.61,96,Low,Completed,HSE & Compliance,85,2536.56
+MP-PLAN-5027,6. Ore/Coal Extraction,2029-04-27,2035-07-13,Block Alpha (North Pit),951812.77,505028.21,94,High,In Progress,HSE & Compliance,44,3311.69
+MP-PLAN-5028,7. Processing & Hauling,2033-01-07,2029-10-12,Block Alpha (North Pit),1014404.58,166363.74,53,Low,Not Started,Environmental Science,34,4189.35
+MP-PLAN-5029,6. Ore/Coal Extraction,2026-03-13,2031-02-21,Block Alpha (North Pit),719469.08,306256.99,92,Medium,Completed,Environmental Science,42,3347.13
+MP-PLAN-5030,9. Progressive Reclamation,2034-08-11,2029-12-07,Block Delta (Tailings Facility),416993.19,75386.54,54,Low,Delayed,Operations,61,1026.15
+MP-PLAN-5031,8. Tailings / Waste Management,2034-11-03,2032-02-20,Block Delta (Tailings Facility),668788.27,511660.29,66,High,Completed,Geology & Exploration,67,4053.14
+MP-PLAN-5032,6. Ore/Coal Extraction,2032-04-16,2026-09-18,Block Gamma (Processing Hub),157757.6,276429.02,65,Low,Completed,Civil Engineering,28,4341.95
+MP-PLAN-5033,5. Overburden Stripping,2035-02-02,2032-02-27,Block Beta (Central Zone),600052.9,156370.29,43,Low,Not Started,Finance & Legal,45,2702.15
+MP-PLAN-5034,10. Mine Closure & Decommissioning,2029-12-28,2026-10-30,Infrastructure Corridor,1095649.56,901978.98,7,Medium,Not Started,HSE & Compliance,68,2799.02
+MP-PLAN-5035,5. Overburden Stripping,2034-08-04,2032-04-16,Infrastructure Corridor,97060.71,911287.71,94,High,Completed,HSE & Compliance,43,353.26
+MP-PLAN-5036,8. Tailings / Waste Management,2027-07-23,2030-06-07,Block Alpha (North Pit),761241.79,1153875.65,80,High,Completed,Civil Engineering,117,3600.15
+MP-PLAN-5037,8. Tailings / Waste Management,2033-09-30,2032-09-10,Block Beta (Central Zone),397361.44,1291982.0,90,High,Completed,Operations,90,481.04
+MP-PLAN-5038,6. Ore/Coal Extraction,2033-05-27,2028-06-09,Block Delta (Tailings Facility),209623.69,203578.98,82,Low,Completed,Geology & Exploration,38,1076.37
+MP-PLAN-5039,9. Progressive Reclamation,2030-09-13,2030-08-02,Block Alpha (North Pit),156588.28,69368.39,10,Medium,Completed,Operations,77,4782.21
+MP-PLAN-5040,3. Infrastructure & Access Road,2028-11-03,2030-07-05,Block Beta (Central Zone),705825.33,414024.16,2,Medium,In Progress,Civil Engineering,9,2311.23
+MP-PLAN-5041,3. Infrastructure & Access Road,2034-05-19,2032-03-19,Block Beta (Central Zone),1159664.18,491515.61,79,Low,Completed,Civil Engineering,87,2372.63
+MP-PLAN-5042,7. Processing & Hauling,2031-08-22,2026-02-06,Infrastructure Corridor,439741.81,758175.53,74,Low,In Progress,Civil Engineering,96,2181.36
+MP-PLAN-5043,9. Progressive Reclamation,2027-10-22,2031-01-17,Block Alpha (North Pit),206601.04,120252.6,73,Medium,In Progress,HSE & Compliance,36,2532.09
+MP-PLAN-5044,3. Infrastructure & Access Road,2030-11-22,2034-05-26,Block Alpha (North Pit),791369.72,1103081.69,44,Low,Not Started,Geology & Exploration,48,4699.41
+MP-PLAN-5045,5. Overburden Stripping,2031-11-07,2029-11-09,Block Beta (Central Zone),446020.5,192512.74,26,Medium,Completed,Environmental Science,99,4688.3
+MP-PLAN-5046,7. Processing & Hauling,2028-12-15,2026-06-19,Block Beta (Central Zone),805181.89,450801.43,55,Low,Delayed,HSE & Compliance,81,3884.77
+MP-PLAN-5047,4. Land Clearing & Topsoil Removal,2033-02-11,2027-10-22,Infrastructure Corridor,262477.89,182218.75,8,Low,In Progress,Environmental Science,106,3557.6
+MP-PLAN-5048,7. Processing & Hauling,2032-08-06,2034-03-31,Block Delta (Tailings Facility),1110799.72,980714.14,97,Low,In Progress,Environmental Science,71,4402.64
+MP-PLAN-5049,6. Ore/Coal Extraction,2033-04-29,2029-03-02,Infrastructure Corridor,127194.92,608254.58,93,Low,In Progress,HSE & Compliance,15,3199.64
+MP-PLAN-5050,7. Processing & Hauling,2031-04-25,2033-08-26,Block Gamma (Processing Hub),291828.26,1277178.43,47,Medium,Delayed,Environmental Science,42,1582.34
+MP-PLAN-5051,6. Ore/Coal Extraction,2031-08-22,2030-03-15,Infrastructure Corridor,666597.78,560770.6,22,Low,Completed,Operations,58,1395.03
+MP-PLAN-5052,2. Environmental Baseline & EIA,2031-11-28,2028-04-07,Block Alpha (North Pit),890258.54,811463.85,61,High,Completed,Civil Engineering,92,2060.45
+MP-PLAN-5053,4. Land Clearing & Topsoil Removal,2034-10-13,2029-12-14,Block Delta (Tailings Facility),97058.56,831931.46,65,Medium,In Progress,HSE & Compliance,11,1935.03
+MP-PLAN-5054,6. Ore/Coal Extraction,2035-03-16,2034-09-29,Block Alpha (North Pit),955937.0,177071.08,67,Low,Delayed,Civil Engineering,33,2729.21
+MP-PLAN-5055,3. Infrastructure & Access Road,2031-04-11,2027-01-08,Block Beta (Central Zone),475603.91,666393.22,1,Medium,Completed,HSE & Compliance,92,2557.49
+MP-PLAN-5056,6. Ore/Coal Extraction,2027-06-25,2033-09-09,Block Gamma (Processing Hub),866435.73,433732.8,66,Medium,In Progress,Operations,76,2721.86
+MP-PLAN-5057,3. Infrastructure & Access Road,2028-05-19,2027-09-17,Block Beta (Central Zone),847800.44,357466.21,29,High,In Progress,Operations,9,410.42
+MP-PLAN-5058,2. Environmental Baseline & EIA,2033-03-04,2028-05-05,Block Delta (Tailings Facility),368512.76,54824.86,85,Low,Completed,Civil Engineering,111,2641.13
+MP-PLAN-5059,4. Land Clearing & Topsoil Removal,2026-02-06,2028-09-29,Block Gamma (Processing Hub),467899.9,1115367.76,15,Low,Completed,Operations,72,2427.96
+MP-PLAN-5060,6. Ore/Coal Extraction,2027-05-07,2030-08-02,Block Alpha (North Pit),916455.5,144663.53,66,High,Completed,Geology & Exploration,114,1158.87
+MP-PLAN-5061,8. Tailings / Waste Management,2028-12-22,2028-09-29,Block Beta (Central Zone),726196.35,1155345.99,95,High,Completed,Environmental Science,116,119.75
+MP-PLAN-5062,9. Progressive Reclamation,2030-03-22,2029-04-06,Infrastructure Corridor,369524.88,1030256.45,43,Medium,Not Started,Geology & Exploration,58,4189.1
+MP-PLAN-5063,6. Ore/Coal Extraction,2028-07-28,2028-02-25,Block Gamma (Processing Hub),407349.67,1024439.12,75,Low,In Progress,Environmental Science,72,1330.91
+MP-PLAN-5064,6. Ore/Coal Extraction,2032-12-03,2031-01-10,Block Alpha (North Pit),199821.09,37443.12,3,Medium,Completed,Geology & Exploration,32,629.72
+MP-PLAN-5065,7. Processing & Hauling,2032-10-08,2028-09-08,Block Gamma (Processing Hub),368488.57,737337.31,33,Medium,Not Started,Geology & Exploration,31,2997.41
+MP-PLAN-5066,5. Overburden Stripping,2034-09-22,2026-07-17,Block Alpha (North Pit),957822.6,797929.77,10,Low,Completed,Operations,108,4116.97
+MP-PLAN-5067,3. Infrastructure & Access Road,2031-05-09,2028-11-24,Infrastructure Corridor,561047.94,1003080.59,52,Medium,Not Started,Civil Engineering,10,4459.73
+MP-PLAN-5068,2. Environmental Baseline & EIA,2035-02-02,2029-11-30,Block Delta (Tailings Facility),420510.52,969460.85,11,High,Completed,HSE & Compliance,25,3693.01
+MP-PLAN-5069,7. Processing & Hauling,2032-05-28,2033-07-08,Block Beta (Central Zone),649055.84,278959.62,24,Medium,Not Started,Operations,5,4219.81
+MP-PLAN-5070,8. Tailings / Waste Management,2032-07-16,2031-02-07,Infrastructure Corridor,187961.91,1250801.66,67,Critical,Completed,Environmental Science,56,1895.65
+MP-PLAN-5071,7. Processing & Hauling,2032-01-30,2033-04-29,Block Gamma (Processing Hub),661841.26,901377.26,84,Medium,In Progress,Operations,99,1543.55
+MP-PLAN-5072,7. Processing & Hauling,2035-05-04,2034-02-24,Block Delta (Tailings Facility),371792.93,667348.55,54,Low,Delayed,Finance & Legal,93,4428.21
+MP-PLAN-5073,6. Ore/Coal Extraction,2027-07-09,2028-01-07,Block Gamma (Processing Hub),598383.43,102701.04,48,Low,In Progress,HSE & Compliance,46,1511.8
+MP-PLAN-5074,7. Processing & Hauling,2031-12-12,2035-03-23,Infrastructure Corridor,77802.16,989103.53,46,Medium,Not Started,Geology & Exploration,106,699.48
+MP-PLAN-5075,4. Land Clearing & Topsoil Removal,2028-04-07,2031-12-19,Block Alpha (North Pit),771988.98,1018200.67,65,Medium,Completed,Geology & Exploration,95,2799.53
+MP-PLAN-5076,7. Processing & Hauling,2031-12-26,2034-08-18,Block Delta (Tailings Facility),1046893.38,178949.14,43,Low,In Progress,HSE & Compliance,43,4275.03
+MP-PLAN-5077,6. Ore/Coal Extraction,2027-03-26,2032-09-24,Block Delta (Tailings Facility),640358.78,1107283.18,26,Low,Completed,HSE & Compliance,82,4104.72
+MP-PLAN-5078,7. Processing & Hauling,2034-02-24,2035-03-16,Block Beta (Central Zone),837084.13,976810.29,31,Medium,Delayed,Operations,101,2888.38
+MP-PLAN-5079,3. Infrastructure & Access Road,2034-07-14,2033-05-06,Block Alpha (North Pit),76916.71,559712.76,11,Medium,In Progress,HSE & Compliance,18,1643.49
+MP-PLAN-5080,8. Tailings / Waste Management,2029-07-13,2034-08-11,Infrastructure Corridor,305754.0,361561.79,64,Low,In Progress,HSE & Compliance,107,666.03
+MP-PLAN-5081,7. Processing & Hauling,2030-11-22,2030-11-15,Block Delta (Tailings Facility),537878.41,494942.43,41,Medium,Delayed,Geology & Exploration,59,3047.4
+MP-PLAN-5082,7. Processing & Hauling,2030-08-30,2029-11-23,Block Alpha (North Pit),99033.02,432457.94,62,Low,Completed,Geology & Exploration,8,2254.38
+MP-PLAN-5083,6. Ore/Coal Extraction,2028-06-30,2030-01-18,Block Alpha (North Pit),118854.05,51638.49,87,Low,In Progress,Civil Engineering,113,287.58
+MP-PLAN-5084,10. Mine Closure & Decommissioning,2027-08-27,2033-07-22,Block Alpha (North Pit),501543.06,413946.5,99,Low,In Progress,Geology & Exploration,14,2256.72
+MP-PLAN-5085,4. Land Clearing & Topsoil Removal,2033-09-23,2028-01-07,Block Delta (Tailings Facility),909463.37,867961.11,14,High,Completed,Operations,5,1233.86
+MP-PLAN-5086,5. Overburden Stripping,2035-05-04,2034-09-22,Block Delta (Tailings Facility),1060647.47,1070197.83,73,Medium,In Progress,Geology & Exploration,107,989.77
+MP-PLAN-5087,4. Land Clearing & Topsoil Removal,2029-12-07,2026-07-10,Block Gamma (Processing Hub),235081.51,1130247.78,44,Medium,In Progress,Civil Engineering,106,2881.21
+MP-PLAN-5088,2. Environmental Baseline & EIA,2030-10-04,2029-07-13,Block Beta (Central Zone),846468.52,788049.3,91,Medium,In Progress,HSE & Compliance,27,4505.82
+MP-PLAN-5089,9. Progressive Reclamation,2028-07-21,2030-03-29,Block Alpha (North Pit),78354.23,562592.13,1,Medium,Completed,Civil Engineering,33,3119.75
+MP-PLAN-5090,3. Infrastructure & Access Road,2034-03-17,2027-07-16,Infrastructure Corridor,1074933.17,1241367.55,100,High,In Progress,Environmental Science,92,1647.39
+MP-PLAN-5091,6. Ore/Coal Extraction,2026-04-17,2027-11-12,Block Alpha (North Pit),565533.54,738831.37,38,Medium,In Progress,Finance & Legal,114,2064.22
+MP-PLAN-5092,7. Processing & Hauling,2028-05-19,2034-09-15,Block Alpha (North Pit),804432.09,1280297.26,24,Low,Completed,Environmental Science,20,3594.37
+MP-PLAN-5093,5. Overburden Stripping,2029-11-23,2035-03-09,Block Alpha (North Pit),799668.28,287062.86,27,High,In Progress,Environmental Science,85,3577.93
+MP-PLAN-5094,1. Land Acquisition & Permit,2032-04-02,2027-06-25,Block Gamma (Processing Hub),67991.49,501274.89,76,Medium,Not Started,Environmental Science,113,4675.94
+MP-PLAN-5095,8. Tailings / Waste Management,2030-05-17,2034-09-15,Block Beta (Central Zone),91253.27,357238.13,1,Medium,In Progress,HSE & Compliance,118,3284.63
+MP-PLAN-5096,6. Ore/Coal Extraction,2031-02-21,2030-03-15,Infrastructure Corridor,516029.79,1162458.72,45,Low,Not Started,Civil Engineering,103,1630.86
+MP-PLAN-5097,6. Ore/Coal Extraction,2033-08-12,2027-11-05,Block Delta (Tailings Facility),759495.1,599735.85,77,Low,Completed,Finance & Legal,16,4982.68
+MP-PLAN-5098,7. Processing & Hauling,2035-02-23,2028-09-01,Block Delta (Tailings Facility),370421.58,444448.34,78,Low,In Progress,Finance & Legal,20,1925.67
+MP-PLAN-5099,7. Processing & Hauling,2031-04-25,2033-01-07,Block Gamma (Processing Hub),818403.55,907209.92,6,Critical,Not Started,Environmental Science,37,1954.55
+MP-PLAN-5100,7. Processing & Hauling,2029-05-04,2031-02-28,Block Delta (Tailings Facility),314067.78,41413.86,82,High,Not Started,Finance & Legal,58,4354.04
+MP-PLAN-5101,5. Overburden Stripping,2035-06-01,2028-05-26,Block Alpha (North Pit),858567.11,835559.06,81,Low,In Progress,Environmental Science,76,122.94
+MP-PLAN-5102,6. Ore/Coal Extraction,2033-11-25,2027-10-22,Block Delta (Tailings Facility),574735.71,650899.88,37,Critical,Completed,HSE & Compliance,44,3502.02
+MP-PLAN-5103,5. Overburden Stripping,2033-09-30,2034-01-20,Block Alpha (North Pit),541110.26,557076.24,17,Low,Delayed,Operations,9,4468.25
+MP-PLAN-5104,10. Mine Closure & Decommissioning,2029-10-19,2026-03-27,Block Alpha (North Pit),367694.34,458160.68,52,Medium,Delayed,HSE & Compliance,20,2572.98
+MP-PLAN-5105,5. Overburden Stripping,2030-11-08,2028-04-28,Block Gamma (Processing Hub),325773.43,466334.32,9,Low,In Progress,Operations,19,3847.54
+MP-PLAN-5106,3. Infrastructure & Access Road,2026-04-10,2032-12-03,Block Gamma (Processing Hub),741757.61,477606.7,18,Medium,Completed,HSE & Compliance,15,3212.14
+MP-PLAN-5107,3. Infrastructure & Access Road,2034-06-09,2030-05-24,Block Alpha (North Pit),185372.52,825737.79,54,Low,In Progress,Finance & Legal,50,3035.86
+MP-PLAN-5108,9. Progressive Reclamation,2031-04-11,2028-05-12,Block Delta (Tailings Facility),1042174.72,329160.25,7,Low,Not Started,Civil Engineering,69,2281.16
+MP-PLAN-5109,5. Overburden Stripping,2029-12-21,2026-11-27,Block Delta (Tailings Facility),315253.28,20306.2,32,Low,In Progress,Geology & Exploration,79,4186.95
+MP-PLAN-5110,7. Processing & Hauling,2030-07-05,2032-01-23,Block Delta (Tailings Facility),754584.73,1228674.44,3,Low,Completed,HSE & Compliance,26,87.41
+MP-PLAN-5111,9. Progressive Reclamation,2032-01-16,2026-09-18,Block Beta (Central Zone),697918.8,836242.2,9,Low,In Progress,Geology & Exploration,72,1179.24
+MP-PLAN-5112,7. Processing & Hauling,2029-02-02,2026-02-13,Block Gamma (Processing Hub),739819.98,1119218.89,71,Medium,Not Started,Environmental Science,44,4849.72
+MP-PLAN-5113,6. Ore/Coal Extraction,2031-07-18,2027-12-24,Block Delta (Tailings Facility),944030.17,886942.4,26,Low,In Progress,Geology & Exploration,42,1493.3
+MP-PLAN-5114,9. Progressive Reclamation,2026-03-20,2033-06-03,Block Beta (Central Zone),981777.06,1158033.38,41,Medium,Completed,Environmental Science,102,3531.04
+MP-PLAN-5115,7. Processing & Hauling,2027-12-31,2030-01-11,Block Gamma (Processing Hub),684015.08,822907.84,39,High,In Progress,Finance & Legal,110,2828.59
+MP-PLAN-5116,5. Overburden Stripping,2034-03-17,2026-10-02,Block Beta (Central Zone),414002.92,1050836.56,54,Low,Completed,Environmental Science,35,2940.11
+MP-PLAN-5117,8. Tailings / Waste Management,2031-09-26,2029-06-15,Block Delta (Tailings Facility),723606.05,1223185.75,28,Medium,In Progress,Environmental Science,106,678.56
+MP-PLAN-5118,7. Processing & Hauling,2030-08-02,2028-08-18,Block Delta (Tailings Facility),328719.36,1013507.51,23,Low,Completed,Geology & Exploration,47,1913.04
+MP-PLAN-5119,6. Ore/Coal Extraction,2030-03-29,2027-03-19,Block Beta (Central Zone),853986.46,323810.8,40,Low,Completed,Civil Engineering,5,4386.44
+MP-PLAN-5120,4. Land Clearing & Topsoil Removal,2033-06-03,2029-11-30,Block Delta (Tailings Facility),171437.96,426783.33,58,High,In Progress,Geology & Exploration,39,1976.66
+MP-PLAN-5121,7. Processing & Hauling,2034-02-10,2028-06-02,Infrastructure Corridor,50245.09,397635.76,90,Low,Not Started,Geology & Exploration,18,4169.94
+MP-PLAN-5122,8. Tailings / Waste Management,2028-02-11,2030-08-30,Block Gamma (Processing Hub),128042.61,489365.16,98,Low,Completed,HSE & Compliance,47,919.2
+MP-PLAN-5123,5. Overburden Stripping,2029-12-07,2028-04-21,Infrastructure Corridor,686611.08,958515.44,36,Medium,In Progress,HSE & Compliance,62,2050.3
+MP-PLAN-5124,6. Ore/Coal Extraction,2035-04-27,2026-12-04,Block Delta (Tailings Facility),726069.93,951396.79,93,Low,Not Started,Geology & Exploration,94,4601.03
+MP-PLAN-5125,5. Overburden Stripping,2033-03-18,2032-09-17,Block Gamma (Processing Hub),120064.5,695490.74,54,Low,In Progress,Operations,72,1243.69
+MP-PLAN-5126,5. Overburden Stripping,2028-07-07,2034-06-23,Block Alpha (North Pit),120567.71,1262461.31,39,Critical,Completed,Civil Engineering,95,1634.44
+MP-PLAN-5127,7. Processing & Hauling,2029-07-27,2032-05-07,Block Beta (Central Zone),188342.96,1048270.86,95,Medium,Completed,Environmental Science,117,4580.35
+MP-PLAN-5128,6. Ore/Coal Extraction,2034-05-05,2032-09-24,Block Gamma (Processing Hub),1153799.21,968062.43,53,Low,Delayed,Finance & Legal,95,2463.27
+MP-PLAN-5129,7. Processing & Hauling,2033-12-23,2035-02-09,Infrastructure Corridor,337476.05,348851.4,1,High,Completed,Finance & Legal,54,1197.33
+MP-PLAN-5130,5. Overburden Stripping,2031-10-17,2028-12-01,Block Gamma (Processing Hub),532833.51,1218146.77,47,Medium,Completed,Operations,99,3492.01
+MP-PLAN-5131,5. Overburden Stripping,2028-08-11,2031-02-07,Block Beta (Central Zone),205397.78,62068.99,98,Low,In Progress,Operations,116,3645.6
+MP-PLAN-5132,4. Land Clearing & Topsoil Removal,2031-01-31,2033-05-13,Block Beta (Central Zone),633347.4,269294.61,85,High,Not Started,Operations,36,1260.43
+MP-PLAN-5133,10. Mine Closure & Decommissioning,2033-08-12,2031-02-14,Block Gamma (Processing Hub),144480.12,757606.07,63,Critical,Completed,Operations,35,1442.96
+MP-PLAN-5134,1. Land Acquisition & Permit,2029-08-31,2031-08-08,Block Alpha (North Pit),1084812.91,1243401.79,61,Low,Not Started,Operations,103,82.36
+MP-PLAN-5135,6. Ore/Coal Extraction,2029-08-03,2030-08-30,Infrastructure Corridor,852165.13,1075055.39,51,Low,Not Started,Geology & Exploration,72,3831.62
+MP-PLAN-5136,6. Ore/Coal Extraction,2035-07-27,2026-11-20,Infrastructure Corridor,61347.08,1173290.27,91,Low,Not Started,Operations,19,269.72
+MP-PLAN-5137,2. Environmental Baseline & EIA,2033-03-18,2034-10-27,Block Gamma (Processing Hub),343415.53,686028.96,100,Low,Not Started,Finance & Legal,76,4763.89
+MP-PLAN-5138,9. Progressive Reclamation,2032-06-04,2030-06-21,Block Delta (Tailings Facility),354025.23,809355.22,0,Low,In Progress,Operations,60,2565.18
+MP-PLAN-5139,3. Infrastructure & Access Road,2033-06-17,2033-05-13,Block Gamma (Processing Hub),718600.02,963667.72,34,Low,Not Started,Operations,16,909.82
+MP-PLAN-5140,6. Ore/Coal Extraction,2029-02-02,2029-06-29,Block Alpha (North Pit),638736.24,845950.0,81,Low,In Progress,Environmental Science,77,267.99
+MP-PLAN-5141,3. Infrastructure & Access Road,2034-04-07,2027-03-05,Infrastructure Corridor,1081428.97,919044.02,85,Low,Completed,Finance & Legal,84,2060.74
+MP-PLAN-5142,7. Processing & Hauling,2033-12-02,2028-06-16,Block Beta (Central Zone),1141067.26,619750.62,66,Low,Completed,Geology & Exploration,108,2920.69
+MP-PLAN-5143,9. Progressive Reclamation,2034-11-17,2033-08-26,Block Delta (Tailings Facility),900365.51,1176110.69,23,Medium,Completed,Finance & Legal,36,1921.92
+MP-PLAN-5144,7. Processing & Hauling,2032-02-06,2027-07-16,Block Alpha (North Pit),353192.98,1276562.84,30,Critical,In Progress,Geology & Exploration,44,1453.83
+MP-PLAN-5145,5. Overburden Stripping,2031-05-23,2029-05-04,Block Delta (Tailings Facility),631745.95,64519.89,41,Low,Completed,Finance & Legal,7,4081.84
+MP-PLAN-5146,9. Progressive Reclamation,2033-04-01,2030-03-01,Block Alpha (North Pit),470266.35,697185.02,33,Low,Completed,Geology & Exploration,34,799.16
+MP-PLAN-5147,6. Ore/Coal Extraction,2030-05-17,2033-02-04,Infrastructure Corridor,1130614.12,549958.35,45,Low,Completed,Civil Engineering,52,4447.89
+MP-PLAN-5148,5. Overburden Stripping,2026-10-30,2026-09-25,Block Gamma (Processing Hub),163037.39,1196331.3,6,Medium,Not Started,HSE & Compliance,90,3697.3
+MP-PLAN-5149,8. Tailings / Waste Management,2031-10-17,2028-09-29,Infrastructure Corridor,190826.79,990575.43,42,Medium,Not Started,Environmental Science,5,3317.06
+MP-PLAN-5150,5. Overburden Stripping,2030-04-05,2028-11-10,Block Alpha (North Pit),1144876.8,420404.61,55,High,In Progress,Environmental Science,18,3561.56
+MP-PLAN-5151,8. Tailings / Waste Management,2032-03-19,2026-12-18,Infrastructure Corridor,631339.18,858554.06,16,Medium,Completed,Geology & Exploration,93,745.6
+MP-PLAN-5152,2. Environmental Baseline & EIA,2034-06-02,2032-10-15,Infrastructure Corridor,580215.76,1040102.42,36,Critical,In Progress,Civil Engineering,33,2287.06
+MP-PLAN-5153,9. Progressive Reclamation,2035-07-20,2031-10-17,Block Alpha (North Pit),759267.3,885026.61,11,High,In Progress,Finance & Legal,21,3744.65
+MP-PLAN-5154,5. Overburden Stripping,2028-01-28,2031-06-27,Block Delta (Tailings Facility),50921.8,661546.46,58,Low,Not Started,Operations,42,4036.41
+MP-PLAN-5155,6. Ore/Coal Extraction,2027-04-30,2027-04-30,Block Gamma (Processing Hub),366256.49,246927.4,17,Low,In Progress,Civil Engineering,32,4205.93
+MP-PLAN-5156,9. Progressive Reclamation,2034-02-24,2029-09-14,Block Beta (Central Zone),1035336.82,405906.47,86,Medium,In Progress,Finance & Legal,91,3986.6
+MP-PLAN-5157,10. Mine Closure & Decommissioning,2026-10-16,2032-09-10,Block Alpha (North Pit),532239.98,730338.76,77,Low,Not Started,Environmental Science,12,823.67
+MP-PLAN-5158,2. Environmental Baseline & EIA,2028-09-22,2026-11-27,Block Gamma (Processing Hub),591375.33,116494.06,93,Medium,Completed,Finance & Legal,7,2449.31
+MP-PLAN-5159,9. Progressive Reclamation,2034-04-07,2028-08-11,Block Beta (Central Zone),37509.42,126801.64,88,High,In Progress,HSE & Compliance,97,3533.22
+MP-PLAN-5160,6. Ore/Coal Extraction,2028-05-12,2032-02-27,Infrastructure Corridor,250950.1,732118.64,31,Medium,In Progress,HSE & Compliance,63,3534.28
+MP-PLAN-5161,9. Progressive Reclamation,2033-06-03,2027-03-19,Infrastructure Corridor,778084.13,1084895.9,98,Medium,In Progress,Geology & Exploration,62,3220.7
+MP-PLAN-5162,6. Ore/Coal Extraction,2033-02-11,2034-03-03,Block Alpha (North Pit),388833.31,724340.88,27,Low,In Progress,Civil Engineering,39,2186.36
+MP-PLAN-5163,5. Overburden Stripping,2034-08-04,2027-10-15,Block Beta (Central Zone),1169497.66,827359.18,14,Low,Completed,Finance & Legal,58,3865.11
+MP-PLAN-5164,7. Processing & Hauling,2026-06-12,2032-10-15,Block Gamma (Processing Hub),30458.78,968726.79,83,Low,Delayed,Operations,24,2653.22
+MP-PLAN-5165,6. Ore/Coal Extraction,2027-07-16,2031-07-04,Block Alpha (North Pit),534732.1,667863.13,95,Critical,Completed,Civil Engineering,11,2628.26
+MP-PLAN-5166,7. Processing & Hauling,2029-04-06,2034-02-24,Block Gamma (Processing Hub),731032.95,66302.04,5,Medium,Completed,Operations,72,4634.16
+MP-PLAN-5167,6. Ore/Coal Extraction,2032-07-09,2034-07-07,Infrastructure Corridor,892003.32,796211.89,34,Medium,In Progress,Finance & Legal,11,400.56
+MP-PLAN-5168,4. Land Clearing & Topsoil Removal,2030-02-22,2026-04-10,Block Delta (Tailings Facility),516859.14,841354.53,20,Low,Completed,Finance & Legal,112,557.43
+MP-PLAN-5169,7. Processing & Hauling,2030-06-14,2029-05-11,Infrastructure Corridor,403695.47,920431.53,78,Medium,In Progress,Operations,19,1571.55
+MP-PLAN-5170,8. Tailings / Waste Management,2030-03-01,2028-12-01,Infrastructure Corridor,430060.55,578204.81,26,Medium,Delayed,Civil Engineering,16,4756.99
+MP-PLAN-5171,8. Tailings / Waste Management,2035-05-11,2029-08-17,Block Beta (Central Zone),275612.05,406932.33,76,Low,Completed,Civil Engineering,102,4131.51
+MP-PLAN-5172,5. Overburden Stripping,2030-08-09,2031-07-18,Block Beta (Central Zone),1167801.59,1082678.85,98,Low,Delayed,Finance & Legal,59,1379.95
+MP-PLAN-5173,6. Ore/Coal Extraction,2026-03-13,2028-12-08,Block Gamma (Processing Hub),987265.2,334562.21,66,Low,Completed,Operations,102,2728.75
+MP-PLAN-5174,3. Infrastructure & Access Road,2032-05-28,2026-06-12,Infrastructure Corridor,788673.62,903613.26,14,Low,Completed,Geology & Exploration,39,3420.06
+MP-PLAN-5175,5. Overburden Stripping,2033-01-07,2030-10-11,Block Beta (Central Zone),363752.32,637960.72,76,Medium,In Progress,Civil Engineering,88,1479.14
+MP-PLAN-5176,8. Tailings / Waste Management,2027-11-12,2034-10-06,Infrastructure Corridor,644876.28,820945.76,85,Low,In Progress,Civil Engineering,29,207.33
+MP-PLAN-5177,8. Tailings / Waste Management,2030-10-18,2035-07-20,Block Gamma (Processing Hub),838100.41,302877.87,16,Low,Completed,Operations,6,1423.52
+MP-PLAN-5178,9. Progressive Reclamation,2032-02-27,2031-10-31,Infrastructure Corridor,62071.08,1206335.43,20,Critical,Not Started,Civil Engineering,79,4853.22
+MP-PLAN-5179,7. Processing & Hauling,2026-02-27,2034-11-10,Infrastructure Corridor,580748.84,46859.27,60,Medium,In Progress,HSE & Compliance,55,3497.68
+MP-PLAN-5180,9. Progressive Reclamation,2026-04-10,2033-10-28,Infrastructure Corridor,1160337.34,1154532.75,60,Low,Completed,Environmental Science,25,2310.37
+MP-PLAN-5181,6. Ore/Coal Extraction,2035-04-20,2028-05-19,Infrastructure Corridor,1005239.68,876967.85,73,Low,Completed,Finance & Legal,57,3873.34
+MP-PLAN-5182,4. Land Clearing & Topsoil Removal,2033-11-25,2029-09-14,Block Gamma (Processing Hub),1167231.29,1214423.05,76,Low,Delayed,Environmental Science,44,1420.5
+MP-PLAN-5183,4. Land Clearing & Topsoil Removal,2034-11-24,2035-03-16,Infrastructure Corridor,153581.08,355976.79,17,High,Delayed,Operations,53,3446.42
+MP-PLAN-5184,4. Land Clearing & Topsoil Removal,2033-09-09,2029-02-16,Block Alpha (North Pit),379805.9,1198282.82,37,Low,Not Started,Civil Engineering,79,284.79
+MP-PLAN-5185,1. Land Acquisition & Permit,2029-08-24,2032-01-02,Block Delta (Tailings Facility),16657.15,788068.8,73,Low,Completed,Finance & Legal,113,4194.92
+MP-PLAN-5186,4. Land Clearing & Topsoil Removal,2026-07-10,2033-09-02,Block Gamma (Processing Hub),1194691.36,1126849.81,57,Low,In Progress,HSE & Compliance,115,415.76
+MP-PLAN-5187,9. Progressive Reclamation,2033-12-30,2028-07-07,Block Gamma (Processing Hub),934772.27,1070689.46,30,Low,Completed,Geology & Exploration,104,1238.46
+MP-PLAN-5188,7. Processing & Hauling,2026-04-10,2029-07-20,Block Alpha (North Pit),245774.01,1155715.81,97,Medium,In Progress,Operations,92,4917.6
+MP-PLAN-5189,9. Progressive Reclamation,2035-07-27,2031-04-25,Infrastructure Corridor,1086485.03,312521.0,25,High,Delayed,Finance & Legal,13,562.73
+MP-PLAN-5190,6. Ore/Coal Extraction,2031-04-25,2030-09-13,Block Delta (Tailings Facility),905901.86,102145.99,91,High,In Progress,Civil Engineering,118,1456.48
+MP-PLAN-5191,6. Ore/Coal Extraction,2033-11-04,2029-08-17,Block Alpha (North Pit),392382.26,428149.01,25,Low,Not Started,Environmental Science,115,439.67
+MP-PLAN-5192,5. Overburden Stripping,2035-03-16,2034-07-14,Infrastructure Corridor,412914.32,312342.47,36,Low,Delayed,Civil Engineering,45,547.49
+MP-PLAN-5193,6. Ore/Coal Extraction,2035-04-13,2026-10-09,Infrastructure Corridor,774023.85,699652.6,99,Low,In Progress,Geology & Exploration,108,4101.93
+MP-PLAN-5194,7. Processing & Hauling,2034-08-04,2034-10-13,Block Gamma (Processing Hub),302588.25,984668.31,18,Low,Completed,Geology & Exploration,113,767.46
+MP-PLAN-5195,8. Tailings / Waste Management,2034-12-22,2031-12-12,Infrastructure Corridor,154906.31,175171.7,98,Low,In Progress,Geology & Exploration,48,3193.77
+MP-PLAN-5196,3. Infrastructure & Access Road,2033-06-24,2033-09-16,Block Alpha (North Pit),360522.74,735142.3,14,Medium,In Progress,Civil Engineering,104,59.86
+MP-PLAN-5197,7. Processing & Hauling,2029-11-30,2034-04-14,Block Delta (Tailings Facility),594105.01,151757.79,49,Medium,In Progress,HSE & Compliance,119,3479.49
+MP-PLAN-5198,1. Land Acquisition & Permit,2027-10-29,2027-03-19,Block Alpha (North Pit),1045613.92,1046224.32,40,Low,In Progress,Environmental Science,61,285.03
+MP-PLAN-5199,7. Processing & Hauling,2029-04-13,2030-02-08,Block Beta (Central Zone),892734.58,176642.07,23,Medium,Completed,Geology & Exploration,49,3468.37
+MP-PLAN-5200,6. Ore/Coal Extraction,2032-09-17,2034-02-03,Block Delta (Tailings Facility),949754.51,557065.6,55,Low,In Progress,Geology & Exploration,69,2780.04
+MP-PLAN-5201,4. Land Clearing & Topsoil Removal,2031-09-05,2028-03-24,Infrastructure Corridor,552302.74,666167.1,48,Medium,In Progress,Civil Engineering,70,3454.07
+MP-PLAN-5202,7. Processing & Hauling,2029-10-05,2032-10-01,Block Beta (Central Zone),15809.99,1101131.14,23,Medium,Completed,Geology & Exploration,46,2560.61
+MP-PLAN-5203,1. Land Acquisition & Permit,2029-04-27,2034-08-25,Infrastructure Corridor,800795.1,1118222.45,37,Low,In Progress,HSE & Compliance,111,1694.62
+MP-PLAN-5204,8. Tailings / Waste Management,2033-10-28,2031-03-21,Block Delta (Tailings Facility),471297.77,407548.4,39,Medium,In Progress,Finance & Legal,106,2225.3
+MP-PLAN-5205,6. Ore/Coal Extraction,2031-11-14,2026-05-01,Block Gamma (Processing Hub),917504.32,1150285.34,59,Low,Not Started,Finance & Legal,68,3620.73
+MP-PLAN-5206,5. Overburden Stripping,2034-01-20,2029-03-09,Block Gamma (Processing Hub),158747.12,410510.56,3,High,In Progress,HSE & Compliance,52,2827.68
+MP-PLAN-5207,6. Ore/Coal Extraction,2034-07-21,2035-06-15,Block Delta (Tailings Facility),34589.86,231988.64,63,Low,Delayed,HSE & Compliance,34,1364.56
+MP-PLAN-5208,5. Overburden Stripping,2033-02-11,2033-02-25,Infrastructure Corridor,922427.44,1009691.45,79,Low,Not Started,Environmental Science,80,454.07
+MP-PLAN-5209,6. Ore/Coal Extraction,2029-06-15,2034-04-21,Block Alpha (North Pit),387713.42,135700.48,82,Medium,In Progress,Civil Engineering,12,4872.98
+MP-PLAN-5210,10. Mine Closure & Decommissioning,2026-03-06,2028-06-09,Block Beta (Central Zone),902835.72,839675.8,1,Medium,Completed,Civil Engineering,88,527.44
+MP-PLAN-5211,7. Processing & Hauling,2034-11-17,2027-07-16,Block Delta (Tailings Facility),1022091.87,248420.08,17,Medium,In Progress,Environmental Science,79,2407.53
+MP-PLAN-5212,6. Ore/Coal Extraction,2034-10-13,2034-07-07,Block Alpha (North Pit),219541.08,81372.54,45,Medium,In Progress,Geology & Exploration,70,3921.86
+MP-PLAN-5213,6. Ore/Coal Extraction,2033-12-09,2032-04-09,Block Beta (Central Zone),473749.51,443635.72,45,Medium,Completed,Geology & Exploration,88,1955.21
+MP-PLAN-5214,2. Environmental Baseline & EIA,2027-05-07,2026-05-29,Block Gamma (Processing Hub),750787.67,263508.14,62,Low,In Progress,HSE & Compliance,35,2850.11
+MP-PLAN-5215,6. Ore/Coal Extraction,2028-01-14,2026-04-17,Block Delta (Tailings Facility),57791.7,887463.45,52,Low,Delayed,HSE & Compliance,22,155.25
+MP-PLAN-5216,7. Processing & Hauling,2032-08-20,2026-02-27,Block Gamma (Processing Hub),1096022.06,580638.91,60,Low,In Progress,Civil Engineering,86,3888.12
+MP-PLAN-5217,6. Ore/Coal Extraction,2034-06-23,2027-01-29,Block Delta (Tailings Facility),470411.77,520747.09,16,Low,In Progress,Operations,16,4255.52
+MP-PLAN-5218,7. Processing & Hauling,2030-04-26,2027-04-30,Block Gamma (Processing Hub),244289.71,747159.2,3,Medium,In Progress,Operations,18,1283.0
+MP-PLAN-5219,7. Processing & Hauling,2027-02-05,2026-07-03,Block Delta (Tailings Facility),867513.49,107770.23,29,High,In Progress,Operations,32,2016.01
+MP-PLAN-5220,3. Infrastructure & Access Road,2032-01-23,2027-10-01,Block Gamma (Processing Hub),725838.22,887324.08,48,Low,In Progress,Geology & Exploration,117,3741.29
+MP-PLAN-5221,6. Ore/Coal Extraction,2033-01-07,2027-03-19,Block Gamma (Processing Hub),767052.83,635246.85,77,Medium,In Progress,Operations,116,1130.48
+MP-PLAN-5222,8. Tailings / Waste Management,2027-03-26,2032-12-31,Block Gamma (Processing Hub),1079218.95,395852.15,3,Medium,Delayed,Civil Engineering,80,1800.37
+MP-PLAN-5223,1. Land Acquisition & Permit,2032-07-23,2028-09-01,Block Gamma (Processing Hub),301996.13,997195.45,69,Low,In Progress,Finance & Legal,80,3912.2
+MP-PLAN-5224,8. Tailings / Waste Management,2027-10-15,2033-09-16,Block Beta (Central Zone),1040065.94,157768.91,88,Low,In Progress,Environmental Science,92,219.93
+MP-PLAN-5225,10. Mine Closure & Decommissioning,2033-12-16,2033-05-20,Block Delta (Tailings Facility),1114108.31,826431.41,29,Medium,In Progress,Environmental Science,72,346.32
+MP-PLAN-5226,3. Infrastructure & Access Road,2033-10-14,2033-10-21,Block Beta (Central Zone),692415.01,364093.51,86,Medium,In Progress,Operations,31,543.4
+MP-PLAN-5227,6. Ore/Coal Extraction,2035-02-02,2032-07-30,Block Beta (Central Zone),154334.55,533736.3,18,Low,Completed,Civil Engineering,95,2241.26
+MP-PLAN-5228,6. Ore/Coal Extraction,2028-07-07,2029-06-15,Block Beta (Central Zone),59695.13,488719.34,18,Low,In Progress,Civil Engineering,31,420.99
+MP-PLAN-5229,6. Ore/Coal Extraction,2031-11-28,2031-03-21,Infrastructure Corridor,565947.44,317979.88,51,Critical,Delayed,HSE & Compliance,76,3072.01
+MP-PLAN-5230,5. Overburden Stripping,2026-03-06,2031-07-04,Infrastructure Corridor,145689.61,252501.3,53,Low,In Progress,Environmental Science,54,2631.1
+MP-PLAN-5231,6. Ore/Coal Extraction,2032-09-10,2033-07-01,Block Alpha (North Pit),81507.53,961527.69,34,Low,Completed,Finance & Legal,80,2101.39
+MP-PLAN-5232,5. Overburden Stripping,2032-01-23,2032-02-20,Block Beta (Central Zone),856438.03,80875.95,55,Medium,Completed,Civil Engineering,90,332.2
+MP-PLAN-5233,6. Ore/Coal Extraction,2029-04-06,2029-03-30,Block Delta (Tailings Facility),32863.13,744280.16,34,Low,Not Started,HSE & Compliance,64,4872.56
+MP-PLAN-5234,4. Land Clearing & Topsoil Removal,2026-01-09,2031-05-09,Block Beta (Central Zone),734192.86,667464.74,78,Low,Delayed,HSE & Compliance,57,599.21
+MP-PLAN-5235,10. Mine Closure & Decommissioning,2033-08-26,2032-02-20,Block Delta (Tailings Facility),266216.23,749328.95,95,Low,Delayed,Geology & Exploration,103,2783.06
+MP-PLAN-5236,8. Tailings / Waste Management,2035-06-01,2033-12-30,Block Beta (Central Zone),963218.11,282075.91,22,Low,Not Started,Operations,85,518.72
+MP-PLAN-5237,3. Infrastructure & Access Road,2029-03-09,2035-01-19,Block Gamma (Processing Hub),1152923.36,1173548.98,59,Low,In Progress,Geology & Exploration,113,3708.42
+MP-PLAN-5238,7. Processing & Hauling,2029-09-14,2026-09-18,Block Alpha (North Pit),24477.09,73819.84,55,Medium,In Progress,Environmental Science,47,1450.06
+MP-PLAN-5239,9. Progressive Reclamation,2026-03-13,2032-08-27,Infrastructure Corridor,1168715.79,1088082.04,77,Low,Completed,Environmental Science,93,2148.5
+MP-PLAN-5240,6. Ore/Coal Extraction,2030-02-08,2031-03-14,Block Beta (Central Zone),869929.56,130742.05,89,Critical,In Progress,Operations,98,4854.16
+MP-PLAN-5241,6. Ore/Coal Extraction,2027-03-19,2029-03-30,Block Gamma (Processing Hub),377984.58,342629.07,99,Low,Completed,Environmental Science,82,1206.61
+MP-PLAN-5242,8. Tailings / Waste Management,2027-11-19,2029-06-22,Infrastructure Corridor,282598.13,1046365.67,14,Low,Completed,Geology & Exploration,74,1032.85
+MP-PLAN-5243,4. Land Clearing & Topsoil Removal,2026-03-20,2035-02-09,Block Delta (Tailings Facility),57122.68,172350.98,60,Low,Completed,Environmental Science,9,863.92
+MP-PLAN-5244,5. Overburden Stripping,2027-11-05,2028-07-07,Block Alpha (North Pit),379254.72,1253465.38,65,Low,Not Started,Operations,80,123.96
+MP-PLAN-5245,5. Overburden Stripping,2028-03-03,2027-07-09,Block Delta (Tailings Facility),628702.97,125456.21,18,Low,Completed,Civil Engineering,14,4366.63
+MP-PLAN-5246,5. Overburden Stripping,2034-08-25,2033-10-21,Block Beta (Central Zone),1142384.25,70783.69,93,Medium,Not Started,Civil Engineering,94,4374.78
+MP-PLAN-5247,7. Processing & Hauling,2035-06-01,2027-09-03,Block Gamma (Processing Hub),925092.28,76250.89,12,Medium,Not Started,Environmental Science,53,2868.13
+MP-PLAN-5248,9. Progressive Reclamation,2035-03-09,2033-02-04,Block Alpha (North Pit),319936.56,396551.98,78,Low,In Progress,Finance & Legal,42,4963.95
+MP-PLAN-5249,6. Ore/Coal Extraction,2035-03-02,2029-02-16,Block Beta (Central Zone),283532.59,740434.88,47,Low,In Progress,HSE & Compliance,105,3369.88
+MP-PLAN-5250,2. Environmental Baseline & EIA,2030-06-07,2030-08-23,Block Beta (Central Zone),575686.28,326691.04,72,Medium,Delayed,Operations,17,1609.48
+MP-PLAN-5251,6. Ore/Coal Extraction,2034-11-24,2034-05-19,Block Delta (Tailings Facility),887763.88,255043.9,96,Critical,Completed,Civil Engineering,7,4709.3
+MP-PLAN-5252,5. Overburden Stripping,2033-09-02,2026-08-07,Block Delta (Tailings Facility),501012.83,532775.86,66,Low,In Progress,Geology & Exploration,45,4299.32
+MP-PLAN-5253,6. Ore/Coal Extraction,2031-06-27,2028-06-02,Block Alpha (North Pit),333970.28,1209432.29,93,High,In Progress,Finance & Legal,101,591.93
+MP-PLAN-5254,1. Land Acquisition & Permit,2032-08-13,2026-02-27,Infrastructure Corridor,70467.78,1206500.3,55,Critical,Completed,Environmental Science,60,1658.47
+MP-PLAN-5255,5. Overburden Stripping,2029-08-24,2032-09-24,Block Beta (Central Zone),1046039.42,449649.01,24,Low,In Progress,Civil Engineering,91,4507.87
+MP-PLAN-5256,8. Tailings / Waste Management,2027-03-12,2026-12-11,Block Beta (Central Zone),902490.07,818607.44,63,Medium,Delayed,Geology & Exploration,12,290.06
+MP-PLAN-5257,6. Ore/Coal Extraction,2031-09-19,2030-01-04,Block Alpha (North Pit),1172637.97,265056.57,32,Medium,In Progress,Civil Engineering,85,2116.8
+MP-PLAN-5258,6. Ore/Coal Extraction,2028-08-25,2034-07-21,Block Delta (Tailings Facility),472199.08,1017061.33,63,Medium,In Progress,Finance & Legal,13,4096.05
+MP-PLAN-5259,7. Processing & Hauling,2034-04-14,2035-01-12,Block Beta (Central Zone),465397.39,92317.44,6,Low,Not Started,HSE & Compliance,58,1746.63
+MP-PLAN-5260,8. Tailings / Waste Management,2027-08-27,2026-01-30,Block Alpha (North Pit),871292.0,727668.5,94,Medium,Completed,Operations,75,3436.41
+MP-PLAN-5261,8. Tailings / Waste Management,2033-12-30,2026-09-04,Block Alpha (North Pit),784050.85,17653.25,16,Medium,Completed,HSE & Compliance,99,899.14
+MP-PLAN-5262,7. Processing & Hauling,2032-11-12,2028-01-14,Infrastructure Corridor,996063.85,348642.64,34,Low,In Progress,Finance & Legal,37,1529.07
+MP-PLAN-5263,5. Overburden Stripping,2034-05-12,2026-03-27,Block Alpha (North Pit),872625.76,297667.8,47,Medium,Completed,Civil Engineering,5,3098.38
+MP-PLAN-5264,5. Overburden Stripping,2033-10-28,2027-10-15,Block Beta (Central Zone),61807.4,496910.6,1,Critical,Not Started,Geology & Exploration,70,196.29
+MP-PLAN-5265,8. Tailings / Waste Management,2030-04-05,2026-11-27,Block Delta (Tailings Facility),677799.73,526922.25,16,Medium,In Progress,Operations,28,3452.38
+MP-PLAN-5266,6. Ore/Coal Extraction,2028-01-21,2031-02-07,Block Delta (Tailings Facility),33710.49,1293063.27,45,High,Completed,Operations,13,3972.82
+MP-PLAN-5267,5. Overburden Stripping,2027-07-02,2026-09-11,Block Delta (Tailings Facility),168287.86,287307.78,11,Medium,Completed,Finance & Legal,19,4480.91
+MP-PLAN-5268,1. Land Acquisition & Permit,2032-11-19,2035-05-04,Block Alpha (North Pit),69239.52,150598.02,51,High,In Progress,Geology & Exploration,29,2914.59
+MP-PLAN-5269,5. Overburden Stripping,2029-10-26,2029-08-24,Block Alpha (North Pit),903572.39,884103.89,64,Low,Not Started,Finance & Legal,93,1319.47
+MP-PLAN-5270,6. Ore/Coal Extraction,2033-09-23,2030-05-10,Block Delta (Tailings Facility),175018.37,168204.33,4,Low,Delayed,Operations,14,4394.16
+MP-PLAN-5271,8. Tailings / Waste Management,2032-05-07,2026-08-21,Block Beta (Central Zone),745294.14,175469.45,48,Low,In Progress,Geology & Exploration,84,452.16
+MP-PLAN-5272,9. Progressive Reclamation,2030-08-16,2035-01-12,Block Alpha (North Pit),1093291.86,198017.76,80,High,Completed,Civil Engineering,97,4071.74
+MP-PLAN-5273,7. Processing & Hauling,2034-12-01,2027-01-15,Block Delta (Tailings Facility),1182909.28,1282814.99,97,Medium,Completed,Operations,37,4804.61
+MP-PLAN-5274,7. Processing & Hauling,2032-04-09,2027-05-14,Block Delta (Tailings Facility),688417.34,322971.24,26,Low,In Progress,Operations,63,2543.37
+MP-PLAN-5275,8. Tailings / Waste Management,2030-08-02,2032-08-13,Block Delta (Tailings Facility),943962.77,736163.38,48,Low,In Progress,Operations,60,1973.27
+MP-PLAN-5276,2. Environmental Baseline & EIA,2028-11-24,2026-06-19,Block Delta (Tailings Facility),1177610.77,845999.25,2,Medium,In Progress,Environmental Science,45,3176.85
+MP-PLAN-5277,8. Tailings / Waste Management,2030-06-07,2032-03-19,Infrastructure Corridor,1120221.57,897177.7,91,Medium,In Progress,Finance & Legal,10,1214.33
+MP-PLAN-5278,2. Environmental Baseline & EIA,2027-10-15,2029-11-30,Block Delta (Tailings Facility),1170975.37,979092.35,0,Low,Completed,Civil Engineering,87,4349.31
+MP-PLAN-5279,3. Infrastructure & Access Road,2029-07-27,2035-01-05,Block Delta (Tailings Facility),1159384.15,296861.39,10,Critical,Completed,HSE & Compliance,112,2652.68
+MP-PLAN-5280,7. Processing & Hauling,2026-12-04,2026-04-17,Block Gamma (Processing Hub),1059377.65,1071354.44,73,Low,Not Started,Operations,12,1764.25
+MP-PLAN-5281,5. Overburden Stripping,2027-06-18,2028-12-01,Infrastructure Corridor,145852.77,1209542.96,10,Low,In Progress,Civil Engineering,50,2738.78
+MP-PLAN-5282,6. Ore/Coal Extraction,2034-07-28,2026-06-26,Block Gamma (Processing Hub),383068.05,783972.2,31,Critical,Not Started,Operations,115,753.7
+MP-PLAN-5283,1. Land Acquisition & Permit,2027-02-12,2031-02-07,Block Delta (Tailings Facility),192696.2,619682.09,84,Low,Not Started,Finance & Legal,113,4376.22
+MP-PLAN-5284,2. Environmental Baseline & EIA,2033-11-25,2034-10-13,Block Delta (Tailings Facility),839817.19,513396.47,90,Low,In Progress,Civil Engineering,39,2301.54
+MP-PLAN-5285,3. Infrastructure & Access Road,2030-01-25,2029-11-16,Infrastructure Corridor,663967.62,773801.6,41,Low,Completed,Operations,16,2363.88
+MP-PLAN-5286,5. Overburden Stripping,2034-04-07,2028-01-07,Block Beta (Central Zone),450908.8,1201341.63,97,Low,In Progress,Operations,23,1068.02
+MP-PLAN-5287,6. Ore/Coal Extraction,2031-09-05,2033-03-11,Block Delta (Tailings Facility),1045839.77,347296.55,71,High,Not Started,Operations,51,4008.65
+MP-PLAN-5288,4. Land Clearing & Topsoil Removal,2027-03-19,2031-03-07,Block Gamma (Processing Hub),225738.71,114347.35,60,Low,In Progress,Civil Engineering,9,4193.42
+MP-PLAN-5289,9. Progressive Reclamation,2028-03-31,2026-07-31,Infrastructure Corridor,578602.5,952025.24,85,Low,Completed,Operations,62,753.56
+MP-PLAN-5290,5. Overburden Stripping,2033-04-22,2034-05-12,Block Beta (Central Zone),248543.68,887100.6,96,Medium,Completed,Finance & Legal,106,2075.01
+MP-PLAN-5291,7. Processing & Hauling,2029-05-04,2033-12-02,Infrastructure Corridor,579806.03,1135305.99,49,Low,Not Started,HSE & Compliance,41,3530.95
+MP-PLAN-5292,7. Processing & Hauling,2035-07-06,2028-05-05,Block Alpha (North Pit),326359.3,1005747.68,74,Low,In Progress,Finance & Legal,14,1150.71
+MP-PLAN-5293,10. Mine Closure & Decommissioning,2028-06-02,2028-06-30,Block Delta (Tailings Facility),1168636.59,889198.16,56,Low,In Progress,Operations,19,1561.6
+MP-PLAN-5294,8. Tailings / Waste Management,2028-11-17,2033-01-07,Block Alpha (North Pit),506230.35,302265.08,73,Critical,In Progress,Operations,16,4208.85
+MP-PLAN-5295,5. Overburden Stripping,2031-01-10,2035-03-09,Infrastructure Corridor,626970.82,250605.04,46,Critical,In Progress,HSE & Compliance,34,1758.36
+MP-PLAN-5296,5. Overburden Stripping,2031-02-07,2034-09-22,Block Delta (Tailings Facility),67358.14,270014.53,66,Medium,Completed,Operations,70,415.2
+MP-PLAN-5297,7. Processing & Hauling,2028-01-28,2026-08-21,Block Gamma (Processing Hub),391371.52,1047347.25,45,High,In Progress,Finance & Legal,30,3486.16
+MP-PLAN-5298,5. Overburden Stripping,2034-07-14,2027-01-08,Block Gamma (Processing Hub),109915.96,468430.9,27,Low,Completed,Operations,29,1624.48
+MP-PLAN-5299,5. Overburden Stripping,2033-08-26,2027-03-05,Block Gamma (Processing Hub),810575.62,229376.13,96,Low,In Progress,Finance & Legal,112,3289.74
+MP-PLAN-5300,7. Processing & Hauling,2033-12-16,2032-12-24,Block Alpha (North Pit),404241.29,783653.23,82,Medium,In Progress,Operations,119,158.84
+MP-PLAN-5301,6. Ore/Coal Extraction,2030-10-18,2032-01-02,Block Alpha (North Pit),239969.51,242335.72,16,High,Completed,Environmental Science,25,3763.35
+MP-PLAN-5302,3. Infrastructure & Access Road,2028-11-24,2029-10-26,Block Gamma (Processing Hub),1060942.07,300531.28,81,Low,Completed,Finance & Legal,49,582.35
+MP-PLAN-5303,6. Ore/Coal Extraction,2026-04-24,2033-06-03,Block Delta (Tailings Facility),861739.48,1295597.23,25,Low,Not Started,Civil Engineering,77,4861.58
+MP-PLAN-5304,4. Land Clearing & Topsoil Removal,2032-09-24,2033-09-23,Infrastructure Corridor,369408.57,935880.18,7,Medium,In Progress,Operations,52,2015.37
+MP-PLAN-5305,6. Ore/Coal Extraction,2033-11-11,2032-01-30,Infrastructure Corridor,953703.19,965696.29,63,High,Completed,Geology & Exploration,39,4303.66
+MP-PLAN-5306,9. Progressive Reclamation,2035-02-02,2033-05-20,Block Alpha (North Pit),938229.32,571006.1,6,High,In Progress,Civil Engineering,67,3080.25
+MP-PLAN-5307,6. Ore/Coal Extraction,2026-04-17,2032-01-02,Block Gamma (Processing Hub),832136.35,1193948.98,19,High,In Progress,HSE & Compliance,88,1283.54
+MP-PLAN-5308,7. Processing & Hauling,2032-09-17,2029-10-12,Block Alpha (North Pit),532239.98,158036.31,93,Low,Completed,Operations,103,3219.87
+MP-PLAN-5309,5. Overburden Stripping,2026-10-23,2029-06-08,Block Alpha (North Pit),857723.22,550334.61,17,Low,In Progress,Environmental Science,40,2868.12
+MP-PLAN-5310,6. Ore/Coal Extraction,2027-04-02,2029-10-12,Block Alpha (North Pit),550366.74,407582.27,78,Low,In Progress,Finance & Legal,114,3831.88
+MP-PLAN-5311,7. Processing & Hauling,2033-04-29,2028-09-29,Block Delta (Tailings Facility),582941.79,596165.97,83,Critical,In Progress,Finance & Legal,62,2182.27
+MP-PLAN-5312,8. Tailings / Waste Management,2026-05-29,2034-12-29,Block Beta (Central Zone),556798.93,1146408.78,83,Low,In Progress,HSE & Compliance,5,1226.38
+MP-PLAN-5313,5. Overburden Stripping,2034-01-06,2030-05-24,Block Delta (Tailings Facility),65427.94,900754.73,14,High,In Progress,Civil Engineering,49,4713.24
+MP-PLAN-5314,5. Overburden Stripping,2028-12-15,2034-01-27,Block Gamma (Processing Hub),1082741.39,543339.69,43,Low,Not Started,Environmental Science,42,1501.61
+MP-PLAN-5315,5. Overburden Stripping,2033-02-11,2029-06-22,Block Beta (Central Zone),73005.0,253583.0,17,High,Not Started,Operations,106,4589.03
+MP-PLAN-5316,6. Ore/Coal Extraction,2034-12-01,2034-01-27,Infrastructure Corridor,968014.81,902095.43,10,Medium,Not Started,Operations,11,3709.99
+MP-PLAN-5317,6. Ore/Coal Extraction,2032-12-10,2034-09-01,Infrastructure Corridor,764042.51,1127976.34,100,Medium,Completed,Environmental Science,107,1108.73
+MP-PLAN-5318,9. Progressive Reclamation,2029-12-21,2028-09-15,Block Alpha (North Pit),1152080.52,1213059.71,20,Low,Completed,Operations,96,4956.34
+MP-PLAN-5319,10. Mine Closure & Decommissioning,2026-07-24,2032-07-30,Block Beta (Central Zone),348721.89,1298076.89,29,Medium,Completed,Geology & Exploration,115,4317.15
+MP-PLAN-5320,5. Overburden Stripping,2034-07-28,2029-11-02,Infrastructure Corridor,1007454.76,669494.35,14,Critical,In Progress,Geology & Exploration,97,2842.38
+MP-PLAN-5321,3. Infrastructure & Access Road,2033-12-09,2032-02-06,Block Delta (Tailings Facility),620144.7,1200665.93,46,Low,Delayed,Operations,99,3542.93
+MP-PLAN-5322,8. Tailings / Waste Management,2030-03-22,2027-05-21,Infrastructure Corridor,375632.93,35100.95,12,Low,Completed,Operations,42,4289.1
+MP-PLAN-5323,6. Ore/Coal Extraction,2028-02-11,2031-03-28,Block Delta (Tailings Facility),225565.88,186703.89,1,Low,In Progress,HSE & Compliance,112,4580.05
+MP-PLAN-5324,7. Processing & Hauling,2027-11-19,2026-10-30,Block Beta (Central Zone),466049.85,480113.97,99,Medium,Completed,HSE & Compliance,104,2695.57
+MP-PLAN-5325,7. Processing & Hauling,2029-11-09,2034-08-04,Block Delta (Tailings Facility),988453.66,495545.65,27,Medium,In Progress,Finance & Legal,98,4830.58
+MP-PLAN-5326,7. Processing & Hauling,2029-04-06,2029-05-11,Infrastructure Corridor,654574.38,314538.19,26,Low,Completed,Geology & Exploration,75,4548.55
+MP-PLAN-5327,9. Progressive Reclamation,2030-09-20,2033-04-15,Block Beta (Central Zone),466369.76,516562.66,24,Medium,Not Started,Environmental Science,24,406.75
+MP-PLAN-5328,6. Ore/Coal Extraction,2028-02-18,2032-07-30,Block Beta (Central Zone),544927.56,488246.16,99,Low,In Progress,Operations,101,4777.79
+MP-PLAN-5329,4. Land Clearing & Topsoil Removal,2033-08-12,2028-12-15,Block Delta (Tailings Facility),354802.53,1031255.64,26,Low,Completed,Geology & Exploration,33,4038.9
+MP-PLAN-5330,3. Infrastructure & Access Road,2031-06-06,2033-01-28,Infrastructure Corridor,425180.28,874194.42,42,High,Completed,HSE & Compliance,81,3287.77
+MP-PLAN-5331,10. Mine Closure & Decommissioning,2030-10-04,2030-10-25,Block Gamma (Processing Hub),1018089.2,28650.57,20,High,In Progress,Environmental Science,54,598.19
+MP-PLAN-5332,4. Land Clearing & Topsoil Removal,2027-06-18,2035-07-06,Block Alpha (North Pit),967764.85,255571.51,21,Low,Not Started,Environmental Science,33,4947.77
+MP-PLAN-5333,4. Land Clearing & Topsoil Removal,2033-05-13,2033-12-02,Block Delta (Tailings Facility),474487.73,887877.76,74,Low,In Progress,Civil Engineering,111,4092.7
+MP-PLAN-5334,7. Processing & Hauling,2032-07-16,2031-11-14,Block Beta (Central Zone),390109.91,184119.53,14,Low,Not Started,Environmental Science,17,4639.22
+MP-PLAN-5335,6. Ore/Coal Extraction,2027-04-23,2028-11-24,Infrastructure Corridor,355028.22,1285659.42,35,High,Not Started,Geology & Exploration,15,4440.78
+MP-PLAN-5336,7. Processing & Hauling,2035-03-30,2032-12-03,Block Gamma (Processing Hub),1133536.15,465606.12,51,Medium,Completed,Finance & Legal,100,579.5
+MP-PLAN-5337,7. Processing & Hauling,2031-11-28,2029-01-19,Block Gamma (Processing Hub),1135331.39,661818.04,62,Medium,In Progress,Geology & Exploration,61,480.97
+MP-PLAN-5338,6. Ore/Coal Extraction,2028-11-24,2033-12-09,Block Beta (Central Zone),503851.36,50970.86,45,Low,Delayed,Operations,10,4797.93
+MP-PLAN-5339,3. Infrastructure & Access Road,2033-08-19,2035-03-16,Infrastructure Corridor,1155444.25,631293.02,17,Low,Completed,Operations,17,4543.31
+MP-PLAN-5340,9. Progressive Reclamation,2032-09-03,2035-02-09,Block Beta (Central Zone),982715.99,1041687.69,90,Medium,Completed,Civil Engineering,61,4761.01
+MP-PLAN-5341,4. Land Clearing & Topsoil Removal,2031-05-23,2033-08-12,Block Alpha (North Pit),995707.38,155382.87,14,Low,Delayed,HSE & Compliance,79,1947.09
+MP-PLAN-5342,6. Ore/Coal Extraction,2031-04-04,2030-02-01,Block Alpha (North Pit),103921.39,292762.82,6,Critical,In Progress,Civil Engineering,86,4020.91
+MP-PLAN-5343,9. Progressive Reclamation,2031-03-21,2029-12-14,Block Alpha (North Pit),1099953.85,971309.88,13,Critical,Not Started,Finance & Legal,76,1733.68
+MP-PLAN-5344,9. Progressive Reclamation,2032-02-06,2030-06-14,Infrastructure Corridor,259812.38,249581.74,41,Medium,In Progress,HSE & Compliance,57,228.11
+MP-PLAN-5345,6. Ore/Coal Extraction,2033-11-04,2032-10-15,Block Beta (Central Zone),41082.42,830502.54,89,Low,Not Started,Civil Engineering,61,1248.86
+MP-PLAN-5346,8. Tailings / Waste Management,2027-07-09,2035-02-23,Block Beta (Central Zone),619058.64,918342.69,81,Low,Completed,Finance & Legal,116,4053.11
+MP-PLAN-5347,7. Processing & Hauling,2032-07-16,2029-12-28,Block Delta (Tailings Facility),1146188.37,333612.56,2,High,In Progress,Civil Engineering,23,4986.78
+MP-PLAN-5348,6. Ore/Coal Extraction,2034-02-03,2026-12-18,Block Beta (Central Zone),227575.97,1049740.56,75,Medium,Completed,Civil Engineering,16,2027.35
+MP-PLAN-5349,6. Ore/Coal Extraction,2027-04-02,2031-03-14,Block Alpha (North Pit),572876.48,197596.79,58,Medium,In Progress,Finance & Legal,106,4631.85
+MP-PLAN-5350,3. Infrastructure & Access Road,2029-05-11,2029-11-30,Block Beta (Central Zone),74063.41,368068.99,59,Medium,Completed,Environmental Science,98,4901.75
+MP-PLAN-5351,6. Ore/Coal Extraction,2034-04-28,2033-12-02,Block Alpha (North Pit),785155.18,717043.74,66,Low,Completed,HSE & Compliance,87,2551.47
+MP-PLAN-5352,6. Ore/Coal Extraction,2027-09-10,2029-08-31,Block Gamma (Processing Hub),630876.45,865959.38,84,Medium,In Progress,Civil Engineering,113,2788.06
+MP-PLAN-5353,6. Ore/Coal Extraction,2032-02-13,2027-08-06,Block Delta (Tailings Facility),956557.55,320098.4,57,Low,In Progress,Finance & Legal,86,135.54
+MP-PLAN-5354,5. Overburden Stripping,2032-11-19,2030-09-13,Block Beta (Central Zone),753282.82,78963.43,87,High,In Progress,Operations,111,266.22
+MP-PLAN-5355,9. Progressive Reclamation,2035-01-12,2027-11-12,Block Gamma (Processing Hub),153184.54,482770.03,86,Medium,In Progress,Operations,103,156.61
+MP-PLAN-5356,1. Land Acquisition & Permit,2031-03-07,2028-05-26,Block Beta (Central Zone),938630.6,504946.35,42,Medium,Completed,Geology & Exploration,85,3827.36
+MP-PLAN-5357,3. Infrastructure & Access Road,2032-02-13,2028-03-10,Infrastructure Corridor,889490.45,367637.35,36,Medium,Completed,Geology & Exploration,14,1453.1
+MP-PLAN-5358,7. Processing & Hauling,2031-03-07,2029-09-21,Block Delta (Tailings Facility),97614.08,107456.76,86,Low,Delayed,Environmental Science,58,3397.15
+MP-PLAN-5359,6. Ore/Coal Extraction,2029-06-22,2032-01-30,Infrastructure Corridor,189438.14,270104.18,80,Medium,In Progress,Finance & Legal,34,3076.85
+MP-PLAN-5360,8. Tailings / Waste Management,2027-12-24,2035-01-26,Block Beta (Central Zone),615683.93,446579.24,84,High,In Progress,Geology & Exploration,106,1508.49
+MP-PLAN-5361,5. Overburden Stripping,2029-10-05,2032-08-27,Block Beta (Central Zone),788302.95,727854.31,0,Low,Not Started,HSE & Compliance,16,4583.52
+MP-PLAN-5362,8. Tailings / Waste Management,2035-03-23,2026-01-09,Infrastructure Corridor,890005.49,863972.03,25,Low,Not Started,HSE & Compliance,95,3626.59
+MP-PLAN-5363,2. Environmental Baseline & EIA,2033-03-11,2028-09-15,Block Alpha (North Pit),523349.2,1267634.7,64,Low,In Progress,Operations,44,1837.37
+MP-PLAN-5364,10. Mine Closure & Decommissioning,2028-08-04,2033-07-22,Block Delta (Tailings Facility),985767.22,786581.35,71,Medium,Completed,HSE & Compliance,22,3440.28
+MP-PLAN-5365,10. Mine Closure & Decommissioning,2032-12-03,2029-12-14,Block Delta (Tailings Facility),509034.99,203551.38,47,Low,In Progress,HSE & Compliance,39,4271.24
+MP-PLAN-5366,10. Mine Closure & Decommissioning,2030-08-09,2030-03-22,Block Delta (Tailings Facility),62948.21,1182457.11,37,Low,Not Started,Geology & Exploration,93,2637.19
+MP-PLAN-5367,2. Environmental Baseline & EIA,2034-08-18,2035-02-02,Block Alpha (North Pit),111378.95,62654.8,58,High,Not Started,Environmental Science,88,375.19
+MP-PLAN-5368,9. Progressive Reclamation,2027-03-05,2029-11-02,Block Gamma (Processing Hub),1149987.58,1230174.4,93,Low,Not Started,HSE & Compliance,118,4743.63
+MP-PLAN-5369,7. Processing & Hauling,2030-07-26,2031-11-21,Block Alpha (North Pit),1019941.64,341384.56,22,Medium,Completed,Civil Engineering,79,2179.84
+MP-PLAN-5370,6. Ore/Coal Extraction,2030-12-13,2028-10-13,Block Gamma (Processing Hub),822243.21,588244.82,68,Low,In Progress,Geology & Exploration,94,4213.78
+MP-PLAN-5371,5. Overburden Stripping,2035-06-15,2027-06-18,Block Delta (Tailings Facility),1154886.75,585889.31,40,High,Not Started,HSE & Compliance,90,4163.4
+MP-PLAN-5372,9. Progressive Reclamation,2028-09-29,2030-01-18,Block Delta (Tailings Facility),94138.34,155638.25,34,Low,Completed,Finance & Legal,43,1499.34
+MP-PLAN-5373,3. Infrastructure & Access Road,2032-06-11,2031-02-14,Block Alpha (North Pit),141305.65,335432.53,45,Medium,In Progress,Civil Engineering,82,3199.99
+MP-PLAN-5374,8. Tailings / Waste Management,2026-11-27,2034-07-14,Infrastructure Corridor,491993.18,635879.62,44,Low,Not Started,Environmental Science,107,2106.52
+MP-PLAN-5375,5. Overburden Stripping,2027-06-11,2031-08-01,Block Alpha (North Pit),1050292.21,694219.64,74,Low,Completed,Environmental Science,98,2141.1
+MP-PLAN-5376,6. Ore/Coal Extraction,2034-12-29,2031-08-01,Block Delta (Tailings Facility),743916.5,584769.7,4,Medium,In Progress,Operations,23,1078.58
+MP-PLAN-5377,6. Ore/Coal Extraction,2033-09-09,2032-07-02,Block Beta (Central Zone),445281.68,600178.89,66,Medium,Not Started,Environmental Science,12,684.39
+MP-PLAN-5378,8. Tailings / Waste Management,2033-02-11,2034-04-14,Infrastructure Corridor,185920.11,1039252.17,86,Low,Completed,Operations,12,4473.02
+MP-PLAN-5379,2. Environmental Baseline & EIA,2031-01-24,2034-06-23,Infrastructure Corridor,93913.38,275958.65,40,Low,Not Started,Operations,54,2431.36
+MP-PLAN-5380,9. Progressive Reclamation,2035-01-12,2028-06-16,Block Delta (Tailings Facility),34810.0,148339.78,24,Low,Not Started,HSE & Compliance,36,2103.08
+MP-PLAN-5381,3. Infrastructure & Access Road,2034-05-12,2027-02-12,Block Gamma (Processing Hub),691810.19,508816.97,69,Low,In Progress,HSE & Compliance,47,203.12
+MP-PLAN-5382,8. Tailings / Waste Management,2031-03-14,2026-06-19,Block Beta (Central Zone),162579.39,612274.5,32,Critical,Completed,Geology & Exploration,103,1263.16
+MP-PLAN-5383,9. Progressive Reclamation,2027-10-15,2032-12-10,Block Alpha (North Pit),858889.27,254143.3,100,Medium,Delayed,Operations,42,1238.8
+MP-PLAN-5384,7. Processing & Hauling,2026-05-01,2030-08-30,Infrastructure Corridor,128159.83,103124.45,23,Medium,Completed,Environmental Science,26,2876.88
+MP-PLAN-5385,2. Environmental Baseline & EIA,2034-01-06,2035-06-01,Block Beta (Central Zone),43397.77,700132.5,6,High,Completed,Geology & Exploration,22,1875.08
+MP-PLAN-5386,5. Overburden Stripping,2033-10-28,2033-03-18,Block Delta (Tailings Facility),427904.38,242638.59,57,High,In Progress,HSE & Compliance,19,2749.99
+MP-PLAN-5387,6. Ore/Coal Extraction,2031-05-09,2028-11-24,Block Alpha (North Pit),164238.07,664234.21,8,Low,In Progress,Environmental Science,52,4289.51
+MP-PLAN-5388,3. Infrastructure & Access Road,2029-05-04,2032-05-28,Block Beta (Central Zone),844698.31,430496.09,0,Medium,In Progress,Geology & Exploration,26,2906.79
+MP-PLAN-5389,8. Tailings / Waste Management,2027-01-22,2034-05-26,Block Gamma (Processing Hub),727194.33,1003666.87,42,Medium,Completed,Environmental Science,63,3033.63
+MP-PLAN-5390,1. Land Acquisition & Permit,2028-12-08,2031-06-06,Block Alpha (North Pit),357306.48,37910.55,74,Low,Completed,Operations,58,277.78
+MP-PLAN-5391,7. Processing & Hauling,2029-09-07,2032-12-24,Infrastructure Corridor,302139.71,843929.13,32,High,In Progress,Operations,44,2401.57
+MP-PLAN-5392,6. Ore/Coal Extraction,2035-02-02,2026-07-10,Block Beta (Central Zone),803752.58,1297637.6,2,Low,Not Started,Finance & Legal,42,695.56
+MP-PLAN-5393,4. Land Clearing & Topsoil Removal,2035-01-26,2031-04-25,Infrastructure Corridor,317249.01,907673.64,55,Low,Completed,Operations,7,97.92
+MP-PLAN-5394,6. Ore/Coal Extraction,2034-06-09,2030-08-23,Block Beta (Central Zone),700775.8,845032.34,64,Low,Delayed,HSE & Compliance,49,349.28
+MP-PLAN-5395,8. Tailings / Waste Management,2032-07-30,2032-12-17,Block Gamma (Processing Hub),644518.63,335131.48,62,Low,Completed,Civil Engineering,99,397.22
+MP-PLAN-5396,7. Processing & Hauling,2033-09-16,2027-03-12,Block Alpha (North Pit),1158206.75,980591.63,85,Critical,In Progress,Civil Engineering,37,1619.95
+MP-PLAN-5397,7. Processing & Hauling,2029-01-26,2031-09-19,Infrastructure Corridor,791335.26,126028.67,32,Medium,Completed,HSE & Compliance,90,274.24
+MP-PLAN-5398,7. Processing & Hauling,2030-07-19,2028-07-07,Block Alpha (North Pit),557056.76,1147386.07,13,Medium,Completed,Operations,49,2913.2
+MP-PLAN-5399,6. Ore/Coal Extraction,2031-07-04,2030-10-04,Block Alpha (North Pit),864873.57,896965.65,57,Low,In Progress,Civil Engineering,76,4400.52
+MP-PLAN-5400,6. Ore/Coal Extraction,2027-06-04,2033-07-22,Infrastructure Corridor,1191174.81,1088675.36,27,Low,Completed,Finance & Legal,107,2571.58
+MP-PLAN-5401,3. Infrastructure & Access Road,2028-09-08,2028-12-29,Block Gamma (Processing Hub),942849.84,874666.4,30,Critical,Completed,Operations,11,695.56
+MP-PLAN-5402,1. Land Acquisition & Permit,2035-01-05,2028-11-10,Block Delta (Tailings Facility),831785.19,191907.92,63,High,In Progress,Finance & Legal,35,337.48
+MP-PLAN-5403,6. Ore/Coal Extraction,2026-04-24,2034-10-27,Block Alpha (North Pit),917950.64,661027.9,91,Critical,Not Started,Geology & Exploration,106,1633.79
+MP-PLAN-5404,6. Ore/Coal Extraction,2028-05-05,2031-03-21,Block Delta (Tailings Facility),915991.28,889784.04,66,Low,Completed,Civil Engineering,97,2136.46
+MP-PLAN-5405,5. Overburden Stripping,2026-12-18,2032-05-14,Block Alpha (North Pit),669272.58,719266.07,72,Low,Delayed,HSE & Compliance,88,2893.64
+MP-PLAN-5406,6. Ore/Coal Extraction,2035-04-06,2033-04-29,Block Delta (Tailings Facility),59974.76,76011.9,3,High,Not Started,Operations,84,922.55
+MP-PLAN-5407,7. Processing & Hauling,2029-02-23,2032-07-23,Block Alpha (North Pit),839871.82,984237.2,17,Medium,Completed,Civil Engineering,43,3887.42
+MP-PLAN-5408,2. Environmental Baseline & EIA,2027-06-25,2034-06-02,Infrastructure Corridor,559139.62,250230.93,40,High,Not Started,Environmental Science,111,3690.11
+MP-PLAN-5409,7. Processing & Hauling,2035-02-02,2031-04-18,Infrastructure Corridor,1105924.77,401923.32,33,Medium,Delayed,Civil Engineering,41,959.55
+MP-PLAN-5410,8. Tailings / Waste Management,2034-07-07,2031-10-03,Block Delta (Tailings Facility),945615.87,121551.46,41,Low,Delayed,Geology & Exploration,9,2932.08
+MP-PLAN-5411,7. Processing & Hauling,2026-02-20,2029-01-12,Block Alpha (North Pit),1078082.61,1194407.53,5,Low,Delayed,Geology & Exploration,37,3915.76
+MP-PLAN-5412,2. Environmental Baseline & EIA,2027-08-13,2035-04-06,Block Delta (Tailings Facility),644035.93,764130.06,43,Low,Completed,Civil Engineering,116,4210.3
+MP-PLAN-5413,5. Overburden Stripping,2030-02-01,2026-07-31,Block Beta (Central Zone),294555.17,18879.05,61,Low,Completed,Geology & Exploration,107,4481.94
+MP-PLAN-5414,6. Ore/Coal Extraction,2028-01-28,2035-04-06,Block Delta (Tailings Facility),273360.31,889190.71,54,Low,In Progress,HSE & Compliance,99,2377.48
+MP-PLAN-5415,6. Ore/Coal Extraction,2032-05-21,2027-11-05,Block Delta (Tailings Facility),703496.3,108132.39,13,Medium,Delayed,Environmental Science,31,1015.73
+MP-PLAN-5416,4. Land Clearing & Topsoil Removal,2033-01-28,2026-09-11,Infrastructure Corridor,927347.75,876595.17,53,Low,Completed,Geology & Exploration,35,2696.74
+MP-PLAN-5417,9. Progressive Reclamation,2028-04-28,2028-10-13,Block Gamma (Processing Hub),713558.49,518272.86,10,Low,Completed,Civil Engineering,92,1265.98
+MP-PLAN-5418,9. Progressive Reclamation,2029-11-02,2034-09-29,Block Gamma (Processing Hub),879193.98,1232918.01,79,Low,Completed,Environmental Science,46,4494.09
+MP-PLAN-5419,3. Infrastructure & Access Road,2030-04-05,2033-11-25,Block Gamma (Processing Hub),1104440.3,65343.38,1,Medium,Completed,HSE & Compliance,26,2367.9
+MP-PLAN-5420,5. Overburden Stripping,2031-07-25,2030-11-01,Block Gamma (Processing Hub),934445.35,1259125.07,50,High,Not Started,HSE & Compliance,79,1630.01
+MP-PLAN-5421,1. Land Acquisition & Permit,2030-12-27,2029-11-23,Block Delta (Tailings Facility),35734.62,69730.89,24,Low,Completed,Geology & Exploration,118,4164.89
+MP-PLAN-5422,6. Ore/Coal Extraction,2026-09-18,2032-08-13,Block Delta (Tailings Facility),458264.26,1124927.83,3,Medium,Not Started,Geology & Exploration,41,3233.95
+MP-PLAN-5423,8. Tailings / Waste Management,2034-11-17,2029-07-27,Block Beta (Central Zone),1187906.15,308774.43,12,Low,Delayed,Environmental Science,88,581.22
+MP-PLAN-5424,6. Ore/Coal Extraction,2029-04-06,2030-09-20,Block Alpha (North Pit),990485.25,82383.39,61,Low,Completed,Civil Engineering,112,2660.97
+MP-PLAN-5425,5. Overburden Stripping,2034-12-08,2028-06-09,Block Gamma (Processing Hub),1053346.73,967907.02,38,High,Not Started,Civil Engineering,107,3646.47
+MP-PLAN-5426,6. Ore/Coal Extraction,2033-07-29,2031-07-25,Block Delta (Tailings Facility),652262.16,338976.09,8,Low,In Progress,Geology & Exploration,33,4909.03
+MP-PLAN-5427,6. Ore/Coal Extraction,2031-07-04,2034-02-17,Block Gamma (Processing Hub),948822.31,315432.74,4,Low,Completed,Civil Engineering,8,4620.2
+MP-PLAN-5428,10. Mine Closure & Decommissioning,2032-03-05,2027-10-15,Block Gamma (Processing Hub),70224.06,1171852.86,100,Medium,In Progress,HSE & Compliance,8,901.5
+MP-PLAN-5429,1. Land Acquisition & Permit,2035-07-20,2034-07-21,Block Alpha (North Pit),485882.99,431905.33,10,High,In Progress,Civil Engineering,100,566.77
+MP-PLAN-5430,5. Overburden Stripping,2031-02-28,2030-07-05,Block Gamma (Processing Hub),946203.16,434617.22,76,High,Completed,Environmental Science,115,4418.02
+MP-PLAN-5431,1. Land Acquisition & Permit,2027-01-29,2026-07-24,Infrastructure Corridor,700806.0,382764.2,91,Critical,In Progress,Civil Engineering,93,4668.91
+MP-PLAN-5432,6. Ore/Coal Extraction,2027-08-20,2031-02-14,Block Gamma (Processing Hub),468503.74,74415.45,21,Low,Not Started,Environmental Science,18,1177.88
+MP-PLAN-5433,7. Processing & Hauling,2032-03-05,2034-01-27,Block Delta (Tailings Facility),72937.37,93014.34,32,Low,Completed,Finance & Legal,52,2422.06
+MP-PLAN-5434,8. Tailings / Waste Management,2028-10-06,2027-11-19,Infrastructure Corridor,21483.8,865157.47,12,Critical,Delayed,HSE & Compliance,71,1601.18
+MP-PLAN-5435,9. Progressive Reclamation,2032-02-13,2032-02-20,Infrastructure Corridor,824687.39,1255614.82,80,Medium,In Progress,Environmental Science,65,2883.41
+MP-PLAN-5436,5. Overburden Stripping,2029-04-13,2033-08-05,Block Gamma (Processing Hub),1007770.83,360954.95,46,Medium,In Progress,Geology & Exploration,42,709.72
+MP-PLAN-5437,6. Ore/Coal Extraction,2033-03-25,2034-08-25,Block Alpha (North Pit),511769.35,541205.58,66,Low,Delayed,Geology & Exploration,76,2320.1
+MP-PLAN-5438,8. Tailings / Waste Management,2034-03-31,2035-03-16,Block Beta (Central Zone),620313.13,345335.17,95,Critical,In Progress,Finance & Legal,17,474.62
+MP-PLAN-5439,7. Processing & Hauling,2034-04-28,2033-10-21,Block Beta (Central Zone),874796.51,738701.43,85,Low,In Progress,Environmental Science,90,4328.58
+MP-PLAN-5440,5. Overburden Stripping,2034-01-27,2034-09-08,Infrastructure Corridor,1027481.69,336761.3,13,Low,Not Started,Environmental Science,98,3955.95
+MP-PLAN-5441,7. Processing & Hauling,2029-11-30,2026-05-01,Block Beta (Central Zone),1122506.14,1250218.29,49,High,Not Started,HSE & Compliance,84,2197.19
+MP-PLAN-5442,9. Progressive Reclamation,2035-03-09,2029-03-23,Block Gamma (Processing Hub),75314.77,539852.74,78,High,Not Started,Geology & Exploration,9,2807.56
+MP-PLAN-5443,2. Environmental Baseline & EIA,2034-04-28,2035-06-29,Block Beta (Central Zone),336616.41,639462.17,65,Low,Completed,Operations,100,2746.39
+MP-PLAN-5444,7. Processing & Hauling,2031-12-05,2035-05-11,Block Alpha (North Pit),452748.52,1285628.46,88,Medium,Delayed,Operations,52,1110.87
+MP-PLAN-5445,5. Overburden Stripping,2033-06-24,2034-12-08,Block Gamma (Processing Hub),1194988.45,598964.24,41,Critical,In Progress,Geology & Exploration,100,4341.96
+MP-PLAN-5446,5. Overburden Stripping,2028-06-23,2026-11-13,Infrastructure Corridor,184469.45,291922.35,73,Medium,In Progress,Environmental Science,53,3031.93
+MP-PLAN-5447,9. Progressive Reclamation,2027-12-10,2035-06-08,Block Beta (Central Zone),425456.95,1265377.42,72,Low,In Progress,Environmental Science,95,517.69
+MP-PLAN-5448,5. Overburden Stripping,2030-06-28,2028-07-14,Block Gamma (Processing Hub),360705.96,588254.09,81,Low,In Progress,Geology & Exploration,102,1770.27
+MP-PLAN-5449,10. Mine Closure & Decommissioning,2030-05-03,2028-12-08,Block Gamma (Processing Hub),1154444.18,732392.26,99,Critical,Not Started,Geology & Exploration,34,2599.77
+MP-PLAN-5450,7. Processing & Hauling,2026-04-24,2033-09-02,Block Beta (Central Zone),285005.09,1175641.59,23,Medium,Not Started,HSE & Compliance,6,476.56
+MP-PLAN-5451,6. Ore/Coal Extraction,2034-01-13,2033-09-23,Block Gamma (Processing Hub),237003.04,49571.51,36,Low,In Progress,Environmental Science,68,3008.09
+MP-PLAN-5452,10. Mine Closure & Decommissioning,2033-10-07,2031-03-21,Block Delta (Tailings Facility),422737.21,125346.09,81,Low,In Progress,Environmental Science,84,532.82
+MP-PLAN-5453,5. Overburden Stripping,2033-12-30,2032-06-11,Infrastructure Corridor,327799.54,422197.75,51,Medium,Completed,HSE & Compliance,56,1911.41
+MP-PLAN-5454,2. Environmental Baseline & EIA,2034-08-25,2026-08-28,Block Gamma (Processing Hub),478866.18,77784.47,87,Medium,Completed,Environmental Science,63,2173.01
+MP-PLAN-5455,2. Environmental Baseline & EIA,2035-01-12,2027-10-15,Block Delta (Tailings Facility),1171456.56,1290785.33,56,High,Completed,Geology & Exploration,49,269.64
+MP-PLAN-5456,9. Progressive Reclamation,2031-10-03,2032-07-23,Infrastructure Corridor,1193490.12,775677.26,38,High,In Progress,Civil Engineering,50,3754.13
+MP-PLAN-5457,7. Processing & Hauling,2034-07-21,2034-03-10,Block Alpha (North Pit),332863.76,850666.03,89,Medium,In Progress,Environmental Science,6,4952.29
+MP-PLAN-5458,7. Processing & Hauling,2029-02-23,2030-06-07,Block Gamma (Processing Hub),1148430.06,549016.89,30,Low,In Progress,Civil Engineering,76,2346.1
+MP-PLAN-5459,7. Processing & Hauling,2034-03-10,2031-07-04,Block Gamma (Processing Hub),978722.9,172852.41,80,Low,Completed,Operations,9,76.28
+MP-PLAN-5460,7. Processing & Hauling,2028-02-25,2026-05-22,Block Delta (Tailings Facility),253614.1,368509.36,94,Low,In Progress,Environmental Science,77,2836.48
+MP-PLAN-5461,2. Environmental Baseline & EIA,2030-02-22,2030-03-22,Block Beta (Central Zone),122942.04,477810.17,14,Medium,In Progress,Geology & Exploration,10,2795.72
+MP-PLAN-5462,6. Ore/Coal Extraction,2027-10-01,2029-04-27,Block Gamma (Processing Hub),871481.46,212765.74,67,Medium,In Progress,Finance & Legal,24,4575.54
+MP-PLAN-5463,6. Ore/Coal Extraction,2027-07-30,2034-09-29,Block Alpha (North Pit),824576.37,1177029.17,66,Low,In Progress,Operations,105,2516.06
+MP-PLAN-5464,6. Ore/Coal Extraction,2032-08-20,2027-06-18,Infrastructure Corridor,356452.03,1278471.68,35,Critical,Not Started,Environmental Science,107,158.72
+MP-PLAN-5465,6. Ore/Coal Extraction,2031-02-14,2028-11-03,Block Alpha (North Pit),653102.54,549249.59,43,Medium,Not Started,Finance & Legal,14,1569.48
+MP-PLAN-5466,2. Environmental Baseline & EIA,2027-12-17,2026-04-24,Block Beta (Central Zone),578663.27,1281522.21,46,High,In Progress,Operations,112,3134.0
+MP-PLAN-5467,9. Progressive Reclamation,2033-08-05,2030-07-19,Block Alpha (North Pit),956808.95,627789.14,8,High,Not Started,Operations,52,2123.67
+MP-PLAN-5468,6. Ore/Coal Extraction,2026-02-13,2026-12-18,Block Delta (Tailings Facility),1030972.66,1055525.73,93,Low,Completed,Operations,24,4924.25
+MP-PLAN-5469,6. Ore/Coal Extraction,2034-08-04,2034-05-26,Block Alpha (North Pit),747307.98,650012.95,57,Low,Not Started,Operations,44,3284.0
+MP-PLAN-5470,10. Mine Closure & Decommissioning,2033-08-26,2032-12-03,Block Delta (Tailings Facility),641554.42,582603.2,42,Medium,Not Started,Operations,89,1257.56
+MP-PLAN-5471,5. Overburden Stripping,2030-11-22,2035-07-20,Infrastructure Corridor,998927.23,1055191.61,48,Medium,In Progress,Civil Engineering,18,415.45
+MP-PLAN-5472,5. Overburden Stripping,2033-09-16,2029-12-07,Block Delta (Tailings Facility),268317.44,595739.09,34,Medium,In Progress,Finance & Legal,71,4378.15
+MP-PLAN-5473,10. Mine Closure & Decommissioning,2033-06-24,2027-02-12,Infrastructure Corridor,1160181.36,912599.31,41,High,Completed,Environmental Science,25,579.7
+MP-PLAN-5474,6. Ore/Coal Extraction,2026-07-24,2032-10-01,Block Gamma (Processing Hub),994178.59,702663.83,99,Medium,In Progress,HSE & Compliance,26,2342.78
+MP-PLAN-5475,6. Ore/Coal Extraction,2031-02-14,2031-05-09,Infrastructure Corridor,312899.39,368528.9,25,Medium,In Progress,HSE & Compliance,93,2512.25
+MP-PLAN-5476,1. Land Acquisition & Permit,2035-06-22,2029-05-04,Infrastructure Corridor,1148051.19,649602.73,4,Low,In Progress,Environmental Science,106,3284.51
+MP-PLAN-5477,6. Ore/Coal Extraction,2026-12-04,2034-06-09,Block Gamma (Processing Hub),51146.14,604838.74,91,Medium,In Progress,HSE & Compliance,103,1519.84
+MP-PLAN-5478,3. Infrastructure & Access Road,2033-10-28,2032-05-21,Block Gamma (Processing Hub),656408.62,1044790.2,18,Medium,Not Started,Civil Engineering,64,2051.5
+MP-PLAN-5479,5. Overburden Stripping,2035-06-29,2034-05-19,Block Gamma (Processing Hub),852395.9,570111.99,92,Low,Completed,Civil Engineering,62,755.34
+MP-PLAN-5480,5. Overburden Stripping,2034-04-28,2033-11-18,Block Beta (Central Zone),424440.22,1149561.2,61,Medium,Completed,Geology & Exploration,5,3953.41
+MP-PLAN-5481,3. Infrastructure & Access Road,2030-10-11,2033-04-29,Block Alpha (North Pit),294415.53,751565.07,12,Critical,Completed,Environmental Science,24,3841.68
+MP-PLAN-5482,5. Overburden Stripping,2031-12-05,2028-03-17,Infrastructure Corridor,262419.7,436579.59,21,High,In Progress,HSE & Compliance,29,4418.28
+MP-PLAN-5483,9. Progressive Reclamation,2030-06-28,2034-04-28,Infrastructure Corridor,447988.89,756836.81,28,Critical,Completed,Environmental Science,93,2961.42
+MP-PLAN-5484,7. Processing & Hauling,2029-03-02,2031-12-26,Block Delta (Tailings Facility),957042.1,854698.87,50,High,In Progress,Geology & Exploration,76,2150.15
+MP-PLAN-5485,9. Progressive Reclamation,2032-05-21,2031-04-11,Block Delta (Tailings Facility),472507.71,642970.67,68,Critical,In Progress,Environmental Science,107,3924.12
+MP-PLAN-5486,2. Environmental Baseline & EIA,2028-03-31,2030-11-08,Block Beta (Central Zone),68336.96,1100682.2,54,Medium,Completed,Operations,42,2511.85
+MP-PLAN-5487,5. Overburden Stripping,2031-10-24,2034-03-31,Block Delta (Tailings Facility),912773.47,420472.88,5,Low,Completed,Civil Engineering,30,2860.7
+MP-PLAN-5488,5. Overburden Stripping,2029-10-12,2032-07-09,Infrastructure Corridor,738760.7,1104239.1,100,Low,Completed,HSE & Compliance,86,1353.03
+MP-PLAN-5489,3. Infrastructure & Access Road,2032-01-02,2031-12-19,Block Alpha (North Pit),614129.77,715504.14,29,Low,In Progress,HSE & Compliance,45,1905.54
+MP-PLAN-5490,8. Tailings / Waste Management,2035-06-08,2027-08-20,Block Beta (Central Zone),740197.32,589013.38,61,Medium,In Progress,Environmental Science,19,1187.23
+MP-PLAN-5491,2. Environmental Baseline & EIA,2031-09-19,2029-01-26,Infrastructure Corridor,377501.83,203192.69,49,Low,Not Started,Operations,116,986.99
+MP-PLAN-5492,4. Land Clearing & Topsoil Removal,2034-08-04,2028-12-01,Block Alpha (North Pit),575226.25,825034.6,34,Low,Completed,Geology & Exploration,34,1939.81
+MP-PLAN-5493,6. Ore/Coal Extraction,2030-10-11,2030-08-30,Block Alpha (North Pit),830227.62,140448.38,52,High,In Progress,Operations,79,1636.36
+MP-PLAN-5494,10. Mine Closure & Decommissioning,2027-08-13,2026-01-09,Block Delta (Tailings Facility),997492.11,410188.09,50,Low,In Progress,Environmental Science,53,3089.65
+MP-PLAN-5495,1. Land Acquisition & Permit,2033-10-14,2029-02-16,Block Delta (Tailings Facility),360084.72,414845.95,33,High,In Progress,Environmental Science,61,3788.47
+MP-PLAN-5496,7. Processing & Hauling,2033-03-25,2028-06-02,Block Beta (Central Zone),82065.09,1022736.92,75,Low,Completed,Civil Engineering,68,4394.73
+MP-PLAN-5497,5. Overburden Stripping,2029-05-18,2026-02-06,Infrastructure Corridor,1072591.32,1091056.88,97,Medium,In Progress,Civil Engineering,92,202.92
+MP-PLAN-5498,6. Ore/Coal Extraction,2030-09-06,2029-11-16,Block Delta (Tailings Facility),568601.66,914254.75,99,Low,In Progress,Finance & Legal,91,2432.63
+MP-PLAN-5499,3. Infrastructure & Access Road,2029-11-16,2028-12-15,Block Gamma (Processing Hub),147100.46,448422.76,78,High,Not Started,Finance & Legal,68,4060.88
